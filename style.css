@@ -764,6 +764,18 @@ img {
     margin-bottom: 45px;
 }
 
+@media (min-width: 601px) {
+    .hero-cta-group {
+        display: grid;
+        grid-template-columns: max-content max-content;
+        justify-content: start;
+    }
+    .hero-cta-group .btn-primary {
+        grid-column: 1 / -1;
+        justify-self: start;
+    }
+}
+
 .hero-metrics {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -2192,7 +2204,12 @@ img {
 
 .contact-actions {
     display: grid;
-    gap: 10px;
+    gap: 16px;
+}
+
+.contact-actions .phone-action,
+.contact-actions .messenger-actions {
+    margin: 0;
 }
 
 .contact-actions .messenger-actions {
@@ -2309,6 +2326,7 @@ img {
 }
 .task-picker[open] summary { border-color: var(--primary); }
 .task-picker[open] summary::after { transform: rotate(180deg); }
+.task-picker:not([open]) .task-options { display: none; }
 .task-options {
     display: grid;
     gap: 4px;

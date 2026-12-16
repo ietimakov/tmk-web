@@ -38,7 +38,7 @@
                 "telephone": "+79659484195",
                 "address": {
                     "@type": "PostalAddress",
-                    "streetAddress": "ул. Горбатова, 2, Территория 3000",
+                    "streetAddress": "ул. Горбатова, 2, оф. 67",
                     "addressLocality": "Уфа",
                     "addressCountry": "RU"
                 }
@@ -99,14 +99,16 @@
         <div class="container top-bar-content">
             <div class="location-badge">
                 <span class="pulse-dot"></span>
-                <span>г. Уфа, ул. Горбатова 2 (Территория 3000) — Работаем Пн-Пт 9:00 - 19:00</span>
+                <span class="top-desktop">г. Уфа, ул. Горбатова 2, оф. 67 — Работаем Пн-Пт 9:00 - 19:00</span>
+                <span class="top-mobile">Уфа, ул. Горбатова, 2, оф. 67 · Пн–Пт 9:00–19:00</span>
             </div>
             <div class="top-contacts">
                 <a href="https://max.ru/u/f9LHodD0cOJwpJ6r_Q7BhaTfJdhE2yAvu9MFI6rVFzwkVeKLxU55GmwC2JM" target="_blank" class="top-max">
-                    <img src="assets/max_logo.svg" alt="MAX" class="max-icon-sm"> Написать в MAX
+                    <img src="assets/max_logo.svg" alt="" class="max-icon-sm">
+                    <span><span class="top-desktop">Написать в </span>MAX</span>
                 </a>
                 <a href="https://t.me/tmkvru" target="_blank" class="top-tg">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg> Telegram
+                    <img src="assets/telegram.svg" alt="" class="max-icon-sm"> Telegram
                 </a>
                 <a href="tel:+79659484195" class="top-phone">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg> +7 (965) 948-4195
@@ -158,33 +160,79 @@
             <div class="space-comet space-comet--three"></div>
         </div>
         <div class="space-rocket" id="spaceRocket" aria-hidden="true">
-            <span class="space-rocket__trail"></span>
-            <svg class="space-rocket__shape" viewBox="0 0 180 80" xmlns="http://www.w3.org/2000/svg" focusable="false">
+            <svg class="space-rocket__shape" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg" focusable="false">
                 <defs>
-                    <linearGradient id="rocketHull" x1="0" x2="0" y1="0" y2="1">
-                        <stop offset="0" stop-color="#ffffff"/>
-                        <stop offset="0.48" stop-color="#dfeefa"/>
-                        <stop offset="1" stop-color="#8da9c6"/>
+                    <linearGradient id="titanium" x2="0" y2="1">
+                        <stop stop-color="#33445e"/><stop offset=".08" stop-color="#b9ddff"/>
+                        <stop offset=".24" stop-color="#fbffff"/><stop offset=".48" stop-color="#b3c5d6"/>
+                        <stop offset=".61" stop-color="#899fb9"/><stop offset=".82" stop-color="#394860"/>
+                        <stop offset=".95" stop-color="#151c30"/><stop offset="1" stop-color="#84dbff"/>
                     </linearGradient>
-                    <linearGradient id="rocketNose" x1="0" x2="1" y1="0" y2="0">
-                        <stop offset="0" stop-color="#34d9ee"/>
-                        <stop offset="1" stop-color="#126fc0"/>
+                    <linearGradient id="carbon" x2=".3" y2="1">
+                        <stop stop-color="#94b7d6"/><stop offset=".26" stop-color="#364965"/>
+                        <stop offset=".48" stop-color="#121d31"/><stop offset=".83" stop-color="#050913"/>
+                        <stop offset="1" stop-color="#425977"/>
                     </linearGradient>
-                    <linearGradient id="rocketFlame" x1="0" x2="1" y1="0" y2="0">
-                        <stop offset="0" stop-color="#fff7b5"/>
-                        <stop offset="0.45" stop-color="#ffad43"/>
-                        <stop offset="1" stop-color="#22bdf2" stop-opacity="0"/>
+                    <linearGradient id="canopy" x2=".2" y2="1">
+                        <stop stop-color="#070b1b"/><stop offset=".19" stop-color="#1166a4"/>
+                        <stop offset=".31" stop-color="#8efaff"/><stop offset=".4" stop-color="#1f6695"/>
+                        <stop offset=".55" stop-color="#0b2144"/><stop offset=".94" stop-color="#040716"/>
+                        <stop offset="1" stop-color="#6896b8"/>
                     </linearGradient>
+                    <linearGradient id="exhaust">
+                        <stop stop-color="white"/><stop offset=".09" stop-color="#acffff"/>
+                        <stop offset=".34" stop-color="#29baff" stop-opacity=".85"/>
+                        <stop offset=".64" stop-color="#3a6bff" stop-opacity=".46"/>
+                        <stop offset="1" stop-color="#405bff" stop-opacity="0"/>
+                    </linearGradient>
+                    <linearGradient id="glint">
+                        <stop stop-color="white" stop-opacity="0"/><stop offset=".48" stop-color="#e6ffff" stop-opacity=".92"/>
+                        <stop offset=".6" stop-color="#9adfff" stop-opacity=".4"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+                    </linearGradient>
+                    <path id="fuselage" d="M8 110Q65 99 138 88L247 82 321 94 321 126 247 138 138 132Q65 121 8 110Z"/>
+                    <clipPath id="hull-mask"><use href="#fuselage"/></clipPath>
+                    <g id="wing">
+                        <path d="M87 100 284 13 323 6 292 57 321 93 214 110Z" fill="url(#carbon)" stroke="#7191b6"/>
+                        <path d="M95 98 284 13 313 9 271 42 184 88Z" fill="url(#titanium)"/>
+                        <path d="M144 79 284 14 310 10" fill="none" stroke="#dcfaff" stroke-width="2"/>
+                        <path d="M207 74 287 34 266 65Z" fill="#435a76"/>
+                        <path d="M236 55 252 51 228 87 189 88Z" fill="#14223a"/>
+                        <path d="M276 57 308 16 293 48Z" fill="#167ab7"/>
+                        <path d="M281 49 308 16M168 86 214 64" stroke="#73f5ff" stroke-width="2"/>
+                        <path d="M201 51 211 59M252 28 264 35M241 62 278 46" stroke="#25344c" fill="none"/>
+                        <path d="M271 64 335 28 351 27 329 67Z" fill="url(#carbon)" stroke="#6086a8"/>
+                        <path d="M287 56 334 30 339 30 311 56Z" fill="#1772b4"/>
+                        <path d="M306 58H387V88H306Z" fill="url(#titanium)"/>
+                        <path d="M358 57 383 54 383 92 358 89Z" fill="url(#carbon)" stroke="#8ba3bb"/>
+                        <path d="M364 57V89M371 56V90M378 55V91" stroke="#91b9d1" stroke-width="2"/>
+                        <path d="M152 87 240 57 319 54 358 60V87L310 96 205 100Z" fill="url(#titanium)" stroke="#324960"/>
+                        <path d="M184 81 242 64 320 60 345 68 267 67Z" fill="white" opacity=".8"/>
+                        <path d="M212 84 272 72 350 71 341 83 263 89Z" fill="url(#carbon)"/>
+                        <path d="M286 76H332" stroke="#64efff" stroke-width="3" stroke-dasharray="4 4"/>
+                        <path d="M256 58 266 72M312 55 324 70M337 57 347 70" stroke="#566984" fill="none"/>
+                        <path d="M383 54V92" stroke="#54ddff" stroke-width="5"/>
+                        <path d="M384 58V88" stroke="white" stroke-width="3"/>
+                    </g>
                 </defs>
-                <path class="space-rocket__flame" d="M154 30 C166 28 175 33 180 40 C175 47 166 52 154 50 Z" fill="url(#rocketFlame)"/>
-                <path d="M125 24 L140 5 L155 25 Z" fill="#0d65a9" stroke="#6cdbff" stroke-width="1.3"/>
-                <path d="M125 56 L140 75 L155 55 Z" fill="#0b5291" stroke="#57c7f6" stroke-width="1.3"/>
-                <path d="M26 40 L49 21 H139 C151 21 159 29 159 40 C159 51 151 59 139 59 H49 Z" fill="url(#rocketHull)" stroke="#95ddf8" stroke-width="1.6"/>
-                <path d="M26 40 L49 21 V59 Z" fill="url(#rocketNose)" stroke="#6bdcf7" stroke-width="1.2"/>
-                <path d="M56 26 H137 C145 26 151 31 153 36" fill="none" stroke="#ffffff" stroke-opacity="0.9" stroke-width="2.2" stroke-linecap="round"/>
-                <path d="M56 54 H138" fill="none" stroke="#5e7893" stroke-opacity="0.45" stroke-width="1.4" stroke-linecap="round"/>
+                <g class="ion-plumes">
+                    <path d="M384 54Q449 56 680 73Q449 90 384 92ZM384 128Q449 130 680 147Q449 164 384 166Z" fill="url(#exhaust)"/>
+                    <path d="M384 64 568 73 384 82ZM384 138 568 147 384 156Z" fill="url(#exhaust)"/>
+                </g>
+                <path d="M167 110 307 69 374 96 356 110 374 124 307 151Z" fill="url(#carbon)"/>
+                <use href="#wing"/><use href="#wing" transform="translate(0 220) scale(1 -1)"/>
+                <path d="M240 110 330 90 361 110 330 130Z" fill="url(#titanium)"/>
+                <use href="#fuselage" fill="url(#titanium)" stroke="#7392ad"/>
+                <path d="M8 110 68 100 61 110 68 120Z" fill="url(#carbon)"/>
+                <path d="M46 110Q103 79 161 96L176 110 161 124Q103 141 46 110Z" fill="#1c2a43" stroke="#8fa9c8"/>
+                <path d="M59 110Q108 87 143 96L152 110 143 124Q108 133 59 110Z" fill="url(#canopy)"/>
+                <path d="M116 95Q103 110 116 125M143 96 152 110 143 124" fill="none" stroke="#0c162b" stroke-width="3"/>
+                <path d="M178 87 188 94H288L304 106 289 124H184L171 133M304 92 314 109 302 129" fill="none" stroke="#4c6484"/>
+                <path d="M180 96H289L300 109 288 121H180L172 110Z" fill="#d5e5f1"/>
+                <image href="assets/logo.webp" x="183" y="96" width="104" height="25"/>
+                <g clip-path="url(#hull-mask)">
+                    <path class="hull-light" d="M-120 145-75 72H-2L-47 145Z" fill="url(#glint)"/>
+                </g>
             </svg>
-            <img class="space-rocket__logo" src="assets/logo.webp" alt="" width="400" height="95" loading="lazy">
         </div>
 
     <!-- Hero Section -->
@@ -210,10 +258,10 @@
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calculator"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg> Рассчитать стоимость за 1 мин
                     </a>
                     <a href="https://max.ru/u/f9LHodD0cOJwpJ6r_Q7BhaTfJdhE2yAvu9MFI6rVFzwkVeKLxU55GmwC2JM" target="_blank" class="btn btn-max btn-lg">
-                        <img src="assets/max_logo.svg" alt="MAX" class="max-icon-btn"> Написать в MAX
+                        <img src="assets/max_logo.svg" alt="MAX" class="max-icon-btn"> MAX
                     </a>
                     <a href="https://t.me/tmkvru" target="_blank" class="btn btn-secondary btn-lg">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg> Telegram
+                        <img src="assets/telegram.svg" alt="" class="max-icon-btn"> Telegram
                     </a>
                 </div>
 
@@ -297,9 +345,15 @@
                 </p>
             </div>
 
+            <div class="service-list"></div>
+            <dialog class="service-preview" aria-labelledby="preview-title">
+                <form method="dialog"><button aria-label="Закрыть">×</button></form>
+                <div class="preview-content"></div>
+            </dialog>
+
             <div class="services-grid">
                 <!-- Card 1: Landing -->
-                <div class="service-card glass-card">
+                <div data-summary="Лендинг" data-art="landing" data-caption="Одна страница для сбора заявок" class="service-card glass-card">
                     <div class="service-header">
                         <div class="service-icon bg-indigo-light">
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layout"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
@@ -329,7 +383,7 @@
                 </div>
 
                 <!-- Card 2: Corporate Site -->
-                <div class="service-card glass-card featured-service">
+                <div data-summary="Сайт-каталог" data-art="catalog" data-caption="Витрина товаров и услуг компании" class="service-card glass-card featured-service">
                     <div class="popular-ribbon">Популярный выбор</div>
                     <div class="service-header">
                         <div class="service-icon bg-cyan-light">
@@ -360,7 +414,7 @@
                 </div>
 
                 <!-- Card 3: E-commerce -->
-                <div class="service-card glass-card">
+                <div data-summary="Интернет-магазин" data-art="shop" data-caption="Продажи с оплатой онлайн" class="service-card glass-card">
                     <div class="service-header">
                         <div class="service-icon bg-purple-light">
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag"><path d="M16 10a4 4 0 0 1-8 0"/><path d="M3.103 6.034h17.794"/><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"/></svg>
@@ -390,7 +444,7 @@
                 </div>
 
                 <!-- Card 4: Marketing & Promotion -->
-                <div class="service-card glass-card">
+                <div data-summary="Продвижение и реклама" data-art="ads" data-caption="Приводим клиентов из Яндекса" class="service-card glass-card">
                     <div class="service-header">
                         <div class="service-icon bg-emerald-light">
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-line-chart"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></svg>
@@ -421,7 +475,7 @@
             </div>
 
             <div class="extra-services">
-                <article class="service-card glass-card">
+                <article data-summary="Доставка OZON для бизнеса" data-art="ozon" data-caption="Доставка заказов без кабинета селлера" class="service-card glass-card">
                     <div class="service-header">
                         <div class="service-icon bg-cyan-light">
                             <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 17H2V5h13v12H9m6-9h4l3 5v4h-2m-5 0h1"/><circle cx="7" cy="17" r="2"/><circle cx="18" cy="17" r="2"/></svg>
@@ -447,7 +501,7 @@
                     </div>
                 </article>
 
-                <article class="service-card glass-card">
+                <article data-summary="Редизайн сайта" data-art="redesign" data-caption="Новый дизайн на вашей CMS" class="service-card glass-card">
                     <div class="service-header">
                         <div class="service-icon bg-purple-light">
                             <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="3" width="20" height="18" rx="3"/><path d="M2 9h20M9 9v12M5 6h2m5 7h7m-7 4h4"/></svg>
@@ -493,6 +547,15 @@
                         <!-- Step 1 -->
                         <div class="calc-step">
                             <label class="step-label">1. Тип веб-сайта:</label>
+                            <details class="mobile-site-type">
+                                <summary><span>Лендинг</span></summary>
+                                <div class="mobile-site-options" aria-label="Тип веб-сайта">
+                                    <button type="button" data-site-type="landing">Лендинг</button>
+                                    <button type="button" data-site-type="corporate">Многостраничный сайт</button>
+                                    <button type="button" data-site-type="shop">Интернет-магазин</button>
+                                    <button type="button" data-site-type="existing">У меня есть сайт</button>
+                                </div>
+                            </details>
                             <div class="radio-buttons-grid">
                                 <label class="radio-card active">
                                     <input type="radio" name="siteType" value="landing" checked>
@@ -516,6 +579,14 @@
                                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag"><path d="M16 10a4 4 0 0 1-8 0"/><path d="M3.103 6.034h17.794"/><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"/></svg>
                                         <div class="radio-title">Интернет-магазин</div>
                                         <div class="radio-desc">Корзина, оплата и товары</div>
+                                    </div>
+                                </label>
+                                <label class="radio-card">
+                                    <input type="radio" name="siteType" value="existing">
+                                    <div class="radio-content">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 22h8m-4-4v4"/></svg>
+                                        <div class="radio-title">У меня есть сайт</div>
+                                        <div class="radio-desc">Без затрат на создание сайта</div>
                                     </div>
                                 </label>
                             </div>
@@ -550,8 +621,18 @@
                                     <div class="checkbox-content">
                                         <span class="chk-box"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg></span>
                                         <div>
-                                            <div class="chk-title">Трафик из VK / Telegram</div>
+                                            <div class="chk-title">Трафик из VK / Telegram / MAX</div>
                                             <div class="chk-desc">Таргетированная реклама и каналы</div>
+                                        </div>
+                                    </div>
+                                </label>
+                                <label class="checkbox-card">
+                                    <input type="checkbox" name="marketing" value="ai">
+                                    <div class="checkbox-content">
+                                        <span class="chk-box"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+                                        <div>
+                                            <div class="chk-title">Продвижение в нейросетях AI</div>
+                                            <div class="chk-desc">Алиса / ChatGPT / Gemini</div>
                                         </div>
                                     </div>
                                 </label>
@@ -577,7 +658,20 @@
                                     <span class="checkmark"></span>
                                     <span>Подключение онлайн-эквайринга (ЮKassa/Тинькофф)</span>
                                 </label>
+                                <label class="custom-checkbox">
+                                    <input type="checkbox" name="extra" value="ozon">
+                                    <span class="checkmark"></span><span>Доставка OZON — 18 000 ₽</span>
+                                </label>
+                                <label class="custom-checkbox">
+                                    <input type="checkbox" name="extra" value="redesign">
+                                    <span class="checkmark"></span><span>Редизайн сайта — 10 000 ₽</span>
+                                </label>
+                                <label class="custom-checkbox">
+                                    <input type="checkbox" name="extra" value="other">
+                                    <span class="checkmark"></span><span>Другая</span>
+                                </label>
                             </div>
+                            <input class="other-extra" type="text" maxlength="160" placeholder="Какая ещё услуга нужна?" hidden>
                         </div>
                     </div>
 
@@ -682,8 +776,14 @@
         <h2 id="quoteTitle">Отправить файл</h2>
         <p>Приложите коммерческое предложение. Мы свяжемся с вами для расчёта скидки 25%.</p>
         <form id="quoteForm" method="post" enctype="multipart/form-data" action="/api/quotes">
+            <label>Имя
+                <input type="text" name="name" autocomplete="name" maxlength="80" placeholder="Как к вам обращаться">
+            </label>
             <label>Ваш телефон
                 <input type="tel" name="phone" required autocomplete="tel" minlength="18" placeholder="+7 (___) ___-__-__">
+            </label>
+            <label>Комментарий
+                <input type="text" name="comment" maxlength="800" placeholder="Необязательно">
             </label>
             <label>Коммерческое предложение
                 <input type="file" name="quote" required accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png" aria-describedby="quoteHint">
@@ -718,7 +818,6 @@
                         </div>
                     </div>
                     <ul class="speed-list">
-                        <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg> Медленный отклик сервера (TTFB > 1.2s)</li>
                         <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg> До 40% пользователей уходят не дождавшись загрузки</li>
                         <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg> Завышенная стоимость клика в Яндекс.Директе</li>
                         <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg> Плохое ранжирование в поисковых системах</li>
@@ -1200,10 +1299,10 @@
                 </div>
                 <div class="promo-action">
                     <a href="https://max.ru/u/f9LHodD0cOJwpJ6r_Q7BhaTfJdhE2yAvu9MFI6rVFzwkVeKLxU55GmwC2JM" target="_blank" class="btn btn-max btn-lg">
-                        <img src="assets/max_logo.svg" alt="MAX" class="max-icon-btn"> Написать в MAX
+                        <img src="assets/max_logo.svg" alt="MAX" class="max-icon-btn"> MAX
                     </a>
                     <a href="https://t.me/tmkvru" target="_blank" class="btn btn-secondary btn-lg">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg> Telegram
+                        <img src="assets/telegram.svg" alt="" class="max-icon-btn"> Telegram
                     </a>
                 </div>
             </div>
@@ -1293,17 +1392,13 @@
                             </div>
                         </div>
 
-                        <div class="contact-detail-item">
-                            <div class="contact-icon bg-emerald-light">
-                                <img src="assets/max_logo.svg" alt="MAX" class="max-icon-sm">
+                        <div class="contact-actions">
+                            <div class="social-links-row phone-action">
+                                <a href="tel:+79659484195" class="social-btn phone"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone-call"><path d="M13 2a9 9 0 0 1 9 9"/><path d="M13 6a5 5 0 0 1 5 5"/><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg> Позвонить</a>
                             </div>
-                            <div>
-                                <span class="detail-label">Мессенджеры для связи</span>
-                                <div class="contact-links-inline">
-                                    <a href="https://max.ru/u/f9LHodD0cOJwpJ6r_Q7BhaTfJdhE2yAvu9MFI6rVFzwkVeKLxU55GmwC2JM" target="_blank" class="detail-val text-cyan">MAX Мессенджер</a>
-                                    <span class="detail-sep">•</span>
-                                    <a href="https://t.me/tmkvru" target="_blank" class="detail-val text-cyan">Telegram @tmkvru</a>
-                                </div>
+                            <div class="social-links-row messenger-actions">
+                                <a href="https://max.ru/u/f9LHodD0cOJwpJ6r_Q7BhaTfJdhE2yAvu9MFI6rVFzwkVeKLxU55GmwC2JM" target="_blank" class="social-btn max"><img src="assets/max_logo.svg" alt="MAX" class="max-icon-btn"> MAX</a>
+                                <a href="https://t.me/tmkvru" target="_blank" class="social-btn tg"><img src="assets/telegram.svg" alt="" class="max-icon-btn"> Telegram</a>
                             </div>
                         </div>
 
@@ -1313,19 +1408,12 @@
                             </div>
                             <div>
                                 <span class="detail-label">Адрес офиса</span>
-                                <span class="detail-val">г. Уфа, ул. Горбатова 2, Территория 3000</span>
-                                <a href="https://go.2gis.com/g027b" target="_blank" class="map-link">
-                                    Открыть в 2ГИС <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
-                                </a>
+                                <span class="detail-val">г. Уфа, ул. Горбатова 2, оф. 67</span>
                             </div>
                         </div>
                     </div>
 
-                    <div class="social-links-row">
-                        <a href="https://max.ru/u/f9LHodD0cOJwpJ6r_Q7BhaTfJdhE2yAvu9MFI6rVFzwkVeKLxU55GmwC2JM" target="_blank" class="social-btn max"><img src="assets/max_logo.svg" alt="MAX" class="max-icon-btn"> MAX</a>
-                        <a href="https://t.me/tmkvru" target="_blank" class="social-btn tg"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg> Telegram</a>
-                        <a href="tel:+79659484195" class="social-btn phone"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone-call"><path d="M13 2a9 9 0 0 1 9 9"/><path d="M13 6a5 5 0 0 1 5 5"/><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg> Позвонить</a>
-                    </div>
+
                 </div>
 
                 <!-- Form Column -->
@@ -1335,34 +1423,36 @@
 
                     <form id="contactForm" class="main-contact-form">
                         <div class="form-group">
-                            <label for="userName">Ваше имя</label>
+                            <label for="userName"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Ваше имя</label>
                             <div class="input-with-icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
                                 <input type="text" id="userName" required placeholder="Алексей">
                             </div>
                         </div>
 
                         <div class="form-group">
-                            <label for="userPhone">Номер телефона</label>
+                            <label for="userPhone"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Номер телефона</label>
                             <div class="input-with-icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>
                                 <input type="tel" id="userPhone" required placeholder="+7 (___) ___-__-__">
                             </div>
                         </div>
 
                         <div class="form-group">
-                            <label for="userTask">Что вас интересует?</label>
-                            <select id="userTask">
+                            <label for="userTask"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Что вас интересует?</label>
+                            <select id="userTask" hidden>
                                 <option value="Лендинг">Создание Лендинга</option>
                                 <option value="Многостраничный сайт">Многостраничный сайт / Каталог</option>
                                 <option value="Интернет-магазин">Интернет-магазин</option>
                                 <option value="Продвижение">Продвижение и реклама (Яндекс.Директ / SEO)</option>
                                 <option value="Консультация">Консультация и бесплатный аудит</option>
                             </select>
+                            <details class="task-picker">
+                                <summary></summary>
+                                <div class="task-options"></div>
+                            </details>
                         </div>
 
                         <div class="form-group">
-                            <label for="userMsg">Комментарий (необязательно)</label>
+                            <label for="userMsg"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11a8 8 0 0 1-8 8H8l-5 3V11a8 8 0 0 1 8-8h2a8 8 0 0 1 8 8z"/></svg>Комментарий (необязательно)</label>
                             <textarea id="userMsg" rows="3" placeholder="Опишите сферу вашего бизнеса..."></textarea>
                         </div>
 
@@ -1388,7 +1478,7 @@
             </div>
             <div class="footer-copy">
                 <p>Copyright © 2019 - 2026 TMK-WEB. Все права защищены.</p>
-                <p class="address-sub">г. Уфа, ул. Горбатова 2, Территория 3000</p>
+                <p class="address-sub">г. Уфа, ул. Горбатова 2, оф. 67</p>
             </div>
         </div>
     </footer>
@@ -1396,12 +1486,12 @@
     <!-- Floating Sticky Action Bar (Mobile & Desktop Quick Access) -->
     <div class="floating-cta-bar">
         <p class="floating-cta-heading">Консультация и смета бесплатно</p>
-        <a href="https://max.ru/u/f9LHodD0cOJwpJ6r_Q7BhaTfJdhE2yAvu9MFI6rVFzwkVeKLxU55GmwC2JM" target="_blank" class="floating-btn max-float" title="Написать в MAX">
+        <a href="https://max.ru/u/f9LHodD0cOJwpJ6r_Q7BhaTfJdhE2yAvu9MFI6rVFzwkVeKLxU55GmwC2JM" target="_blank" class="floating-btn max-float" title="MAX">
             <img src="assets/max_logo.svg" alt="MAX" class="max-icon-btn">
             <span class="btn-text">MAX</span>
         </a>
         <a href="https://t.me/tmkvru" target="_blank" class="floating-btn tg-float" title="Написать в Telegram">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg>
+            <img src="assets/telegram.svg" alt="" class="max-icon-btn">
             <span class="btn-text">Telegram</span>
         </a>
         <a href="tel:+79659484195" class="floating-btn phone-float" title="Позвонить">
@@ -1418,12 +1508,12 @@
         </summary>
         <div class="contact-panel">
             <p>Консультация и смета бесплатно</p>
-            <a href="https://max.ru/u/f9LHodD0cOJwpJ6r_Q7BhaTfJdhE2yAvu9MFI6rVFzwkVeKLxU55GmwC2JM" target="_blank" rel="noopener noreferrer" class="floating-btn max-float" title="Написать в MAX">
+            <a href="https://max.ru/u/f9LHodD0cOJwpJ6r_Q7BhaTfJdhE2yAvu9MFI6rVFzwkVeKLxU55GmwC2JM" target="_blank" rel="noopener noreferrer" class="floating-btn max-float" title="MAX">
                 <img src="assets/max_logo.svg" alt="">
                 <span class="btn-text">MAX</span>
             </a>
             <a href="https://t.me/tmkvru" target="_blank" rel="noopener noreferrer" class="floating-btn tg-float" title="Написать в Telegram">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg>
+                <img src="assets/telegram.svg" alt="" class="max-icon-btn">
                 <span class="btn-text">Telegram</span>
             </a>
             <a href="tel:+79659484195" class="floating-btn phone-float" title="Позвонить">

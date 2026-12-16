@@ -6,7 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
     if (!rocket || !earth || !moon || !rocket.animate) return;
 
-    const DURATION = 8000;
+    const DURATION = 6800;
     let flight = null;
     let nextFlight = null;
     let resizeTimer = null;
@@ -15,7 +15,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const isMobile = () => window.matchMedia('(max-width: 600px)').matches;
 
-    const between = (a, b, share) => a + (b - a) * share;
 
     function clearFlight() {
         window.clearTimeout(nextFlight);
@@ -44,43 +43,38 @@ document.addEventListener('DOMContentLoaded', () => {
             x: Math.min(window.innerWidth - 22, earthRect.left + earthRect.width * 0.25),
             y: earthRect.top + earthRect.height * 0.7
         };
-        const center = { x: window.innerWidth * 0.52, y: window.innerHeight * 0.5 };
         const to = {
             x: Math.max(18, moonRect.left + moonRect.width * 0.78),
             y: moonRect.top + moonRect.height * 0.36
         };
         const halfWidth = rocket.offsetWidth / 2;
         const halfHeight = rocket.offsetHeight / 2;
-        const fullSize = 1.08;
-
-        function frame(offset, x, y, scale, degrees, opacity, easing) {
+        const cx = window.innerWidth / 2;
+        const cy = window.innerHeight / 2;
+        const departure = Math.atan2(cy - to.y, cx - to.x) * 180 / Math.PI;
+        function frame(offset, x, y, angle, bank, scale, opacity = 1, easing = 'linear') {
             return {
-                offset,
-                transform: `translate3d(${x - halfWidth}px, ${y - halfHeight}px, 0) rotate(${degrees}deg) scale(${scale})`,
-                opacity,
-                ...(easing ? { easing } : {})
+                offset, opacity, easing,
+                transform: `translate3d(${x - halfWidth}px, ${y - halfHeight}px, 0) rotate(${angle}deg) perspective(760px) rotateX(${bank}deg) scale(${scale})`
             };
         }
 
+        // Approach, hold the logo in view for two seconds, then ignite.
         const frames = [
-            frame(0, from.x, from.y, 0.025, -18, 0),
-            frame(0.045, from.x - 8, from.y + 5, 0.065, -18, 1, 'ease-out'),
-            frame(0.18, between(from.x, center.x, 0.3), between(from.y, center.y, 0.3) - 30, 0.28, -18, 1),
-            frame(0.38, between(from.x, center.x, 0.82), between(from.y, center.y, 0.82) - 18, 0.78, -18, 1, 'ease-out'),
-            frame(0.47, center.x, center.y, fullSize, -18, 1),
-            frame(0.52, center.x + 4, center.y - 3, fullSize, 72, 1),
-            frame(0.57, center.x + 7, center.y - 6, fullSize, 162, 1),
-            frame(0.62, center.x + 4, center.y - 3, fullSize, 252, 1),
-            frame(0.67, center.x, center.y, fullSize, 342, 1),
-            frame(0.72, center.x, center.y, fullSize, 342, 1, 'ease-in'),
-            frame(0.82, between(center.x, to.x, 0.3), between(center.y, to.y, 0.3) - 15, 0.88, 337, 1),
-            frame(0.94, between(center.x, to.x, 0.82), between(center.y, to.y, 0.82), 0.31, 337, 1),
-            frame(1, to.x, to.y, 0.035, 337, 0)
+            frame(0, from.x, from.y, -15, 43, .04, 0),
+            frame(.08, from.x + (cx - from.x) * .1, from.y + (cy - from.y) * .07, -17, 34, .18, 1, 'cubic-bezier(.33,.12,.32,1)'),
+            frame(.52, cx, cy, -5, 0, 1.26, 1, 'ease-in-out'),
+            frame(.68, cx - 3, cy - 5, -4, 3, 1.29, 1, 'ease-in-out'),
+            frame(.82, cx - 5, cy, -5, 0, 1.26, 1, 'ease-in'),
+            frame(.87, cx + 7, cy - 3, departure, -14, 1.24, 1, 'cubic-bezier(.48,0,.8,.55)'),
+            frame(.98, cx + (to.x - cx) * .82, cy + (to.y - cy) * .82, departure, -39, .24),
+            frame(1, to.x, to.y, departure, -43, .035, 0)
         ];
 
+        rocket.style.setProperty('--flight-time', DURATION + 'ms');
         rocket.style.visibility = 'visible';
         rocket.classList.add('is-flying');
-        flight = rocket.animate(frames, { duration: DURATION, fill: 'both', easing: 'linear' });
+        flight = rocket.animate(frames, { duration: DURATION, fill: 'both' });
         flight.onfinish = () => {
             rocket.style.visibility = 'hidden';
             rocket.classList.remove('is-flying');
@@ -90,6 +84,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     document.addEventListener('visibilitychange', () => {
+        rocket.classList.toggle('is-paused', document.hidden);
         if (document.hidden) {
             if (flight) flight.pause();
             return;
@@ -129,5 +124,10 @@ document.addEventListener('DOMContentLoaded', () => {
             rocketEnabled = content?.features?.rocketEnabled !== false;
             scheduleFlight(1400);
         })
-        .catch(error => console.warn('Не удалось загрузить настройку ракеты:', error));
+        .catch(error => {
+            if (location.protocol === 'file:') {
+                rocketEnabled = true;
+                scheduleFlight(1400);
+            } else console.warn('Не удалось загрузить настройку ракеты:', error);
+        });
 });

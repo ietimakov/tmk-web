@@ -101,19 +101,24 @@ document.addEventListener('DOMContentLoaded', () => {
     let basePrices = {
         landing: { price: 25000, days: '3 – 5 дней', name: 'Лендинг' },
         corporate: { price: 45000, days: '7 – 10 дней', name: 'Многостраничный сайт' },
-        shop: { price: 75000, days: 'от 14 дней', name: 'Интернет-магазин' }
+        shop: { price: 75000, days: 'от 14 дней', name: 'Интернет-магазин' },
+        existing: { price: 0, days: 'По выбранным услугам', name: 'У меня есть сайт' }
     };
 
     let marketingPrices = {
         yandex: { price: 15000, name: 'Яндекс.Директ' },
         seo: { price: 18000, name: 'SEO продвижение' },
-        smm: { price: 12000, name: 'Трафик VK/Telegram' }
+        smm: { price: 12000, name: 'Трафик VK / Telegram / MAX' },
+        ai: { price: 35000, name: 'Продвижение в нейросетях AI (Алиса / ChatGPT / Gemini)' }
     };
 
     let extraPrices = {
         crm: { price: 5000, name: 'CRM' },
         pagespeed: { price: 5000, name: 'PageSpeed 95+' },
-        payment: { price: 8000, name: 'Онлайн-оплата' }
+        payment: { price: 8000, name: 'Онлайн-оплата' },
+        ozon: { price: 18000, name: 'Доставка OZON' },
+        redesign: { price: 10000, name: 'Редизайн сайта' },
+        other: { price: 0, name: 'Другая услуга' }
     };
 
     let currentCalcSummary = {};
@@ -149,7 +154,8 @@ document.addEventListener('DOMContentLoaded', () => {
         extraCheckboxes.forEach(chk => {
             if (extraPrices[chk.value]) {
                 totalPrice += extraPrices[chk.value].price;
-                extraNames.push(extraPrices[chk.value].name);
+                const other = document.querySelector('.other-extra');
+                extraNames.push(chk.value === 'other' && other.value.trim() ? other.value.trim() : extraPrices[chk.value].name);
             }
         });
 
@@ -288,6 +294,45 @@ document.addEventListener('DOMContentLoaded', () => {
         chk.addEventListener('change', updateCalculator);
     });
 
+    const mobileSiteType = document.querySelector('.mobile-site-type');
+    const otherExtra = document.querySelector('.other-extra');
+    const mobileSiteLabel = mobileSiteType.querySelector('summary span');
+    const mobileSiteOptions = mobileSiteType.querySelectorAll('[data-site-type]');
+    function syncMobileSiteType(value) {
+        mobileSiteOptions.forEach(option => {
+            const selected = option.dataset.siteType === value;
+            option.classList.toggle('selected', selected);
+            option.setAttribute('aria-pressed', String(selected));
+            if (selected) mobileSiteLabel.textContent = option.textContent;
+        });
+    }
+    mobileSiteOptions.forEach(option => {
+        option.addEventListener('click', () => {
+            const radio = document.querySelector(`input[name="siteType"][value="${option.dataset.siteType}"]`);
+            if (!radio) return;
+            radio.checked = true;
+            radio.dispatchEvent(new Event('change', { bubbles: true }));
+            mobileSiteType.open = false;
+            mobileSiteType.querySelector('summary').focus();
+        });
+    });
+    document.querySelectorAll('input[name="siteType"]').forEach(radio => {
+        radio.addEventListener('change', () => syncMobileSiteType(radio.value));
+        if (radio.checked) syncMobileSiteType(radio.value);
+    });
+    document.addEventListener('click', event => {
+        if (!mobileSiteType.contains(event.target)) mobileSiteType.open = false;
+    });
+    mobileSiteType.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && mobileSiteType.open) {
+            mobileSiteType.open = false;
+            mobileSiteType.querySelector('summary').focus();
+        }
+    });
+    const otherCheck = document.querySelector('input[name="extra"][value="other"]');
+    otherCheck.addEventListener('change', () => { otherExtra.hidden = !otherCheck.checked; });
+    otherExtra.addEventListener('input', updateCalculator);
+
     // Initialize Calculator
     updateCalculator();
 
@@ -374,6 +419,48 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 6. Modal Callbacks
     const modalBackdrop = document.getElementById('modalBackdrop');
+    const mobileServices = matchMedia('(max-width: 600px)');
+    const serviceList = document.querySelector('.service-list');
+    const preview = document.querySelector('.service-preview');
+    function showMobileServices() {
+        if (!mobileServices.matches) {
+            preview.close();
+            return;
+        }
+        if (serviceList.childElementCount) return;
+        document.querySelectorAll('#services .service-card').forEach(card => {
+            const tile = document.createElement('button');
+            tile.type = 'button';
+            tile.setAttribute('aria-haspopup', 'dialog');
+            const banner = document.createElement('span');
+            banner.className = 'service-banner ' + card.dataset.art;
+            banner.setAttribute('aria-hidden', 'true');
+            const title = document.createElement('span');
+            title.textContent = card.dataset.summary || card.querySelector('.service-title').textContent;
+            const meta = document.createElement('small');
+            meta.textContent = 'Подробнее';
+            const caption = document.createElement('span');
+            caption.className = 'service-caption';
+            caption.textContent = card.dataset.caption || '';
+            tile.append(banner, title, caption, meta);
+            tile.addEventListener('click', () => {
+                const detail = card.cloneNode(true);
+                detail.querySelector('.service-title').id = 'preview-title';
+                detail.querySelector('.open-modal-btn').onclick = () => {
+                    preview.close();
+                    card.querySelector('.open-modal-btn').click();
+                };
+                const content = preview.querySelector('.preview-content');
+                content.classList.toggle('extra-services', !!card.closest('.extra-services'));
+                content.replaceChildren(detail);
+                preview.showModal();
+                preview.scrollTop = 0;
+            });
+            serviceList.append(tile);
+        });
+    }
+    mobileServices.addEventListener('change', showMobileServices);
+    showMobileServices();
     const modalClose = document.getElementById('modalClose');
     const modalTitle = document.getElementById('modalTitle');
     const modalServiceInput = document.getElementById('modalServiceInput');
@@ -475,6 +562,46 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    const taskSelect = document.getElementById('userTask');
+    const taskPicker = document.querySelector('.task-picker');
+    if (taskSelect && taskPicker) {
+        const summary = taskPicker.querySelector('summary');
+        const options = taskPicker.querySelector('.task-options');
+        function syncTaskPicker() {
+            summary.textContent = taskSelect.selectedOptions[0].textContent;
+            options.querySelectorAll('button').forEach(button => {
+                const selected = button.value === taskSelect.value;
+                button.classList.toggle('selected', selected);
+                button.setAttribute('aria-pressed', String(selected));
+            });
+        }
+        Array.from(taskSelect.options).forEach(option => {
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.value = option.value;
+            button.textContent = option.textContent;
+            button.addEventListener('click', () => {
+                taskSelect.value = option.value;
+                taskSelect.dispatchEvent(new Event('change', { bubbles: true }));
+                taskPicker.open = false;
+                summary.focus();
+            });
+            options.appendChild(button);
+        });
+        taskSelect.addEventListener('change', syncTaskPicker);
+        taskSelect.form.addEventListener('reset', () => setTimeout(syncTaskPicker, 0));
+        document.addEventListener('click', event => {
+            if (!taskPicker.contains(event.target)) taskPicker.open = false;
+        });
+        taskPicker.addEventListener('keydown', event => {
+            if (event.key === 'Escape') {
+                taskPicker.open = false;
+                summary.focus();
+            }
+        });
+        syncTaskPicker();
+    }
+
     const contactForm = document.getElementById('contactForm');
     if (contactForm) {
         contactForm.addEventListener('submit', async (e) => {
@@ -526,7 +653,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const quoteStatus = quoteDialog.querySelector('[role="status"]');
     const sendQuote = quoteForm.querySelector('button');
     const attachment = quoteForm.elements.quote;
-    const hostedQuote = !['localhost', '127.0.0.1'].includes(location.hostname) && location.protocol !== 'file:';
+    const smtpQuote = quoteForm.action.startsWith('https://') && new URL(quoteForm.action).origin !== location.origin;
+    const hostedQuote = !smtpQuote && !['localhost', '127.0.0.1'].includes(location.hostname) && location.protocol !== 'file:';
     const quoteIntro = quoteDialog.querySelector('p');
     function showQuoteChats(manual = true) {
         if (manual) {
@@ -537,7 +665,9 @@ document.addEventListener('DOMContentLoaded', () => {
             const link = source.cloneNode(false);
             link.addEventListener('click', () => trackGoal('quote25_chat'));
             link.className = 'btn btn-outline';
-            link.textContent = source.textContent.trim();
+            const icon = source.querySelector('img').cloneNode();
+            icon.className = 'max-icon-btn';
+            link.append(icon, source.textContent.trim());
             return link;
         });
         quoteStatus.replaceChildren(...links);
@@ -597,10 +727,18 @@ document.addEventListener('DOMContentLoaded', () => {
             const response = await fetch(quoteForm.action, {
                 method: 'POST', body: new FormData(quoteForm)
             });
+            if (response.status === 429) {
+                quoteStatus.textContent = 'Слишком много запросов. Попробуйте позже.';
+                return;
+            }
+            if ([413, 415].includes(response.status)) {
+                quoteStatus.textContent = 'Проверьте размер и формат файла. Попробуйте прикрепить PDF до 10 МБ.';
+                return;
+            }
             if (!response.ok || !(await response.json()).saved) throw new Error();
             quoteForm.reset();
             quoteForm.hidden = true;
-            quoteStatus.textContent = 'Файл получен. Спасибо!';
+            quoteStatus.textContent = smtpQuote ? 'Предложение отправлено. Спасибо!' : 'Файл сохранён локально.';
         } catch {
             quoteStatus.textContent = 'Не удалось отправить файл. Повторите попытку.';
         } finally {

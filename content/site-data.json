@@ -19,6 +19,11 @@
         "price": 75000,
         "days": "от 14 дней",
         "name": "Интернет-магазин"
+      },
+      "existing": {
+        "price": 0,
+        "days": "По выбранным услугам",
+        "name": "У меня есть сайт"
       }
     },
     "marketing": {
@@ -32,7 +37,11 @@
       },
       "smm": {
         "price": 12000,
-        "name": "Трафик VK/Telegram"
+        "name": "Трафик VK / Telegram / MAX"
+      },
+      "ai": {
+        "price": 35000,
+        "name": "Продвижение в нейросетях AI (Алиса / ChatGPT / Gemini)"
       }
     },
     "extras": {
@@ -47,6 +56,18 @@
       "payment": {
         "price": 8000,
         "name": "Онлайн-оплата"
+      },
+      "ozon": {
+        "price": 18000,
+        "name": "Доставка OZON"
+      },
+      "redesign": {
+        "price": 10000,
+        "name": "Редизайн сайта"
+      },
+      "other": {
+        "price": 0,
+        "name": "Другая услуга"
       }
     }
   },

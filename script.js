@@ -53,7 +53,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         try {
-            await fetch(`https://api.telegram.org/bot${TG_BOT_TOKEN}/sendMessage`, {
+            const response = await fetch(`https://api.telegram.org/bot${TG_BOT_TOKEN}/sendMessage`, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
@@ -62,6 +62,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     parse_mode: 'HTML'
                 })
             });
+            return response.ok && (await response.json()).ok === true;
         } catch (error) {
             console.error('Error sending Telegram notification:', error);
         }
@@ -416,10 +417,44 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
+    function trackGoal(goal) {
+        if (!goal) return;
+        try {
+            window.ym?.(94724643, 'reachGoal', goal);
+        } catch (error) {
+            console.warn('Метрика недоступна', error);
+        }
+    }
+
+    const serviceGoals = {
+        'Доставка OZON для бизнеса': 'ozon_lead',
+        'Редизайн вашего сайта': 'redesign_lead'
+    };
+
+    async function submitLead(form, message, goal) {
+        const button = form.querySelector('button[type="submit"]');
+        if (button.disabled) return false;
+        button.disabled = true;
+        try {
+            if (await sendTelegramNotification(message)) {
+                trackGoal(goal);
+                return true;
+            }
+            showToast('Не удалось отправить заявку', 'Повторите попытку или свяжитесь с нами по телефону.');
+            return false;
+        } finally {
+            button.disabled = false;
+        }
+    }
+
+    document.querySelectorAll('.promo-action a').forEach(link => {
+        link.addEventListener('click', () => trackGoal('promo20_chat'));
+    });
+
     // Form Handlers & Telegram Dispatcher
     const calcForm = document.getElementById('calcForm');
     if (calcForm) {
-        calcForm.addEventListener('submit', (e) => {
+        calcForm.addEventListener('submit', async (e) => {
             e.preventDefault();
             const phone = document.getElementById('calcPhone').value;
 
@@ -432,7 +467,7 @@ document.addEventListener('DOMContentLoaded', () => {
                           `⏱ <b>Сроки:</b> ${currentCalcSummary.time}\n` +
                           `💰 <b>Итоговая цена (со скидкой 20%):</b> <b>${currentCalcSummary.discountPrice}</b> (без скидки: ${currentCalcSummary.oldPrice})`;
 
-            sendTelegramNotification(tgMsg);
+            if (!await submitLead(calcForm, tgMsg, currentCalcSummary.marketing !== 'Без рекламы' ? 'promo20_lead' : null)) return;
 
             showToast('Скидка 20% забронирована!', `Спасибо! Наш специалист перезвонит на номер ${phone} в течение 15 минут.`);
             calcForm.reset();
@@ -442,7 +477,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const contactForm = document.getElementById('contactForm');
     if (contactForm) {
-        contactForm.addEventListener('submit', (e) => {
+        contactForm.addEventListener('submit', async (e) => {
             e.preventDefault();
             const name = document.getElementById('userName').value;
             const phone = document.getElementById('userPhone').value;
@@ -455,7 +490,7 @@ document.addEventListener('DOMContentLoaded', () => {
                           `🎯 <b>Интересует:</b> ${task}\n` +
                           `💬 <b>Комментарий:</b> ${msg}`;
 
-            sendTelegramNotification(tgMsg);
+            if (!await submitLead(contactForm, tgMsg, serviceGoals[task])) return;
 
             showToast('Заявка успешно принята!', 'Мы уже обрабатываем ваше обращение и скоро свяжемся с вами.');
             contactForm.reset();
@@ -464,7 +499,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const modalForm = document.getElementById('modalForm');
     if (modalForm) {
-        modalForm.addEventListener('submit', (e) => {
+        modalForm.addEventListener('submit', async (e) => {
             e.preventDefault();
             const phone = document.getElementById('modalPhone').value;
             const service = document.getElementById('modalServiceInput').value || 'Консультация';
@@ -473,7 +508,7 @@ document.addEventListener('DOMContentLoaded', () => {
                           `🎯 <b>Услуга:</b> ${service}\n` +
                           `📱 <b>Телефон:</b> <code>${phone}</code>`;
 
-            sendTelegramNotification(tgMsg);
+            if (!await submitLead(modalForm, tgMsg, serviceGoals[service])) return;
 
             if (modalBackdrop) modalBackdrop.classList.remove('active');
             showToast('Запрос отправлен!', 'Наш менеджер свяжется с вами в течение 15 минут.');
@@ -500,6 +535,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         const links = [...document.querySelectorAll('.quick-contact a[target="_blank"]')].map(source => {
             const link = source.cloneNode(false);
+            link.addEventListener('click', () => trackGoal('quote25_chat'));
             link.className = 'btn btn-outline';
             link.textContent = source.textContent.trim();
             return link;
@@ -516,6 +552,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         }
         quoteDialog.showModal();
+        trackGoal('quote25_open');
     });
     quoteDialog.querySelector('.modal-close').onclick = () => quoteDialog.close();
     quoteDialog.onclick = event => {
@@ -546,6 +583,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (!navigator.canShare(data)) return showQuoteChats();
             try {
                 await navigator.share(data);
+                trackGoal('quote25_share');
                 quoteForm.reset();
                 quoteDialog.close();
             } catch (error) {

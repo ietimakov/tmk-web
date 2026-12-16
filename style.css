@@ -2118,7 +2118,23 @@ img {
 
 .contacts-info {
     padding: 40px;
+    display: flex;
+    flex-direction: column;
 }
+
+.office-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1.9;
+    object-fit: cover;
+    object-position: center 70%;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-color);
+    margin-top: 0;
+}
+
+.contacts-info .contact-details-list { margin-bottom: 20px; }
 
 .contacts-info h2 {
     font-size: 2.2rem;

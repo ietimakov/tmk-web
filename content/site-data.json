@@ -52,6 +52,123 @@
   },
   "portfolio": [
     {
+      "id": "master-lodok",
+      "title": "Мастер Лодок",
+      "category": "Производство • Уфа",
+      "categories": [
+        "services"
+      ],
+      "description": "Сайт крупного производителя надувных лодок и моторов с каталогом дилеров по РФ.",
+      "tags": [
+        "Производитель",
+        "Каталог моторов",
+        "Карта дилеров"
+      ],
+      "score": "96/100 PageSpeed",
+      "image": "assets/portfolio_masterlodok.jpg",
+      "url": "https://master-lodok.ru/"
+    },
+    {
+      "id": "altyn-magnesium",
+      "title": "Горный магний",
+      "category": "Лендинг • Производство",
+      "categories": [
+        "services"
+      ],
+      "description": "Лендинг одного продукта с рассказом о производстве, документами и возможностью заказать магний напрямую у производителя.",
+      "tags": [
+        "Лендинг",
+        "Заказ онлайн"
+      ],
+      "score": "Проект онлайн",
+      "image": "assets/portfolio_magnesium.jpg",
+      "url": "https://mg.altyn-trava.ru/"
+    },
+    {
+      "id": "oersted",
+      "title": "OERSTED",
+      "category": "Производство • Конструкции",
+      "categories": [
+        "services"
+      ],
+      "description": "Сайт завода светопрозрачных конструкций с направлениями по дверям, окнам, раздвижным системам и фасадам.",
+      "tags": [
+        "Производство",
+        "Окна и двери",
+        "Фасады"
+      ],
+      "score": "Проект онлайн",
+      "image": "assets/portfolio_oersted_global.webp",
+      "url": "https://oersted-global.ru/"
+    },
+    {
+      "id": "energosfera",
+      "title": "Энергосфера",
+      "category": "Услуги • Электролаборатория",
+      "categories": [
+        "auto",
+        "services"
+      ],
+      "description": "Сайт электролаборатории по испытаниям и измерениям электрооборудования и проверке релейной защиты.",
+      "tags": [
+        "Электролаборатория",
+        "Испытания",
+        "Услуги"
+      ],
+      "score": "Проект онлайн",
+      "image": "assets/portfolio_en_sf.webp",
+      "url": "https://en-sf.ru/"
+    },
+    {
+      "id": "ursova",
+      "title": "Алёна Урсова",
+      "category": "Сайт-портфолио • Живопись",
+      "categories": [
+        "services"
+      ],
+      "description": "Персональная галерея художницы с каталогом картин, ценами, отметками о проданных работах и авторским блогом.",
+      "tags": [
+        "Галерея",
+        "Блог"
+      ],
+      "score": "Проект онлайн",
+      "image": "assets/portfolio_ursova.jpg",
+      "url": "https://ursova-al.ru/"
+    },
+    {
+      "id": "integro-dom",
+      "title": "Интегро-Дом",
+      "category": "Строительство • Уфа",
+      "categories": [
+        "services"
+      ],
+      "description": "Сайт производителя домовых конструкций и загородного домостроения под ключ в Уфе.",
+      "tags": [
+        "Строительство",
+        "Домокомплекты",
+        "Каталог проектов"
+      ],
+      "score": "98/100 PageSpeed",
+      "image": "assets/portfolio_integrodom.webp",
+      "url": "http://integro-dom.ru/"
+    },
+    {
+      "id": "altyn-trava",
+      "title": "Алтын-Трава",
+      "category": "Интернет-магазин • Башкирия",
+      "categories": [
+        "ecom"
+      ],
+      "description": "Интернет-магазин натуральных продуктов из Башкирии с каталогом, корзиной и разделом о сборе трав на Урале.",
+      "tags": [
+        "Каталог",
+        "Корзина"
+      ],
+      "score": "Проект онлайн",
+      "image": "assets/portfolio_altyn.jpg",
+      "url": "https://dev.altyn-trava.ru/"
+    },
+    {
       "id": "ufashintorg",
       "title": "Уфашинторг",
       "category": "Интернет-магазин • Уфа",
@@ -102,40 +219,6 @@
       "score": "97/100 PageSpeed",
       "image": "assets/portfolio_auto.webp",
       "url": ""
-    },
-    {
-      "id": "master-lodok",
-      "title": "Мастер Лодок",
-      "category": "Производство • Уфа",
-      "categories": [
-        "services"
-      ],
-      "description": "Сайт крупного производителя надувных лодок и моторов с каталогом дилеров по РФ.",
-      "tags": [
-        "Производитель",
-        "Каталог моторов",
-        "Карта дилеров"
-      ],
-      "score": "96/100 PageSpeed",
-      "image": "assets/portfolio_masterlodok.webp",
-      "url": ""
-    },
-    {
-      "id": "integro-dom",
-      "title": "Интегро-Дом",
-      "category": "Строительство • Уфа",
-      "categories": [
-        "services"
-      ],
-      "description": "Сайт производителя домовых конструкций и загородного домостроения под ключ в Уфе.",
-      "tags": [
-        "Строительство",
-        "Домокомплекты",
-        "Каталог проектов"
-      ],
-      "score": "98/100 PageSpeed",
-      "image": "assets/portfolio_integrodom.webp",
-      "url": "http://integro-dom.ru/"
     },
     {
       "id": "futurewheels",
@@ -191,23 +274,6 @@
       "url": "https://master-furgon.ru/"
     },
     {
-      "id": "oersted",
-      "title": "OERSTED",
-      "category": "Производство • Конструкции",
-      "categories": [
-        "services"
-      ],
-      "description": "Сайт завода светопрозрачных конструкций с направлениями по дверям, окнам, раздвижным системам и фасадам.",
-      "tags": [
-        "Производство",
-        "Окна и двери",
-        "Фасады"
-      ],
-      "score": "Проект онлайн",
-      "image": "assets/portfolio_oersted_global.webp",
-      "url": "https://oersted-global.ru/"
-    },
-    {
       "id": "rus-les-torg",
       "title": "РусЛесТорг",
       "category": "Производство • Пиломатериалы",
@@ -223,24 +289,6 @@
       "score": "Проект онлайн",
       "image": "assets/portfolio_rus_les_torg.webp",
       "url": "https://rus-les-torg.ru/"
-    },
-    {
-      "id": "energosfera",
-      "title": "Энергосфера",
-      "category": "Услуги • Электролаборатория",
-      "categories": [
-        "auto",
-        "services"
-      ],
-      "description": "Сайт электролаборатории по испытаниям и измерениям электрооборудования и проверке релейной защиты.",
-      "tags": [
-        "Электролаборатория",
-        "Испытания",
-        "Услуги"
-      ],
-      "score": "Проект онлайн",
-      "image": "assets/portfolio_en_sf.webp",
-      "url": "https://en-sf.ru/"
     },
     {
       "id": "sprin",

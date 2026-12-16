@@ -243,11 +243,7 @@ document.addEventListener('DOMContentLoaded', () => {
             return card;
         });
         grid.replaceChildren(...cards);
-        const activeFilter = document.querySelector('.filter-btn.active')?.dataset.filter || 'all';
-        grid.querySelectorAll('.portfolio-card').forEach(card => {
-            const categories = (card.dataset.category || '').split(/\s+/);
-            card.style.display = activeFilter === 'all' || categories.includes(activeFilter) ? 'flex' : 'none';
-        });
+        updatePortfolio();
     }
 
     window.tmkSiteDataPromise = fetch('content/site-data.json')
@@ -295,25 +291,36 @@ document.addEventListener('DOMContentLoaded', () => {
     updateCalculator();
 
     // 4. Portfolio Filters
-    const filterBtns = document.querySelectorAll('.filter-btn');
+    const filterBtns = document.querySelectorAll('#portfolioFilters .filter-btn');
+    const portfolioMore = document.getElementById('portfolioMore');
+    let portfolioExpanded = false;
+
+    function updatePortfolio() {
+        const filter = document.querySelector('#portfolioFilters .active')?.dataset.filter || 'all';
+        const previewSize = 6;
+        let matches = 0;
+        document.querySelectorAll('#portfolioGrid .portfolio-card').forEach(card => {
+            const matchesFilter = filter === 'all' || card.dataset.category.split(' ').includes(filter);
+            if (matchesFilter) matches++;
+            card.hidden = !matchesFilter || (!portfolioExpanded && matches > previewSize);
+        });
+        if (portfolioMore) portfolioMore.hidden = portfolioExpanded || matches <= previewSize;
+    }
+
+    portfolioMore?.addEventListener('click', () => {
+        portfolioExpanded = true;
+        updatePortfolio();
+    });
 
     filterBtns.forEach(btn => {
         btn.addEventListener('click', () => {
             filterBtns.forEach(b => b.classList.remove('active'));
             btn.classList.add('active');
-
-            const filterValue = btn.getAttribute('data-filter');
-
-            document.querySelectorAll('.portfolio-card').forEach(card => {
-                const categories = (card.getAttribute('data-category') || '').split(/\s+/);
-                if (filterValue === 'all' || categories.includes(filterValue)) {
-                    card.style.display = 'flex';
-                } else {
-                    card.style.display = 'none';
-                }
-            });
+            portfolioExpanded = false;
+            updatePortfolio();
         });
     });
+    updatePortfolio();
 
     // 5. FAQ Accordion
     const faqItems = document.querySelectorAll('.faq-item');
@@ -336,6 +343,32 @@ document.addEventListener('DOMContentLoaded', () => {
                 questionBtn.setAttribute('aria-expanded', 'true');
             }
         });
+    });
+
+    const quickContact = document.querySelector('.quick-contact');
+    const mobileContacts = window.matchMedia('(max-width: 600px)');
+    const heroObserver = new IntersectionObserver(([entry]) => {
+        quickContact.hidden = !mobileContacts.matches || entry.boundingClientRect.bottom > 0;
+        if (quickContact.hidden) quickContact.open = false;
+    });
+    function syncQuickContact() {
+        heroObserver.disconnect();
+        quickContact.hidden = true;
+        quickContact.open = false;
+        if (mobileContacts.matches) heroObserver.observe(document.getElementById('hero'));
+    }
+    mobileContacts.addEventListener('change', syncQuickContact);
+    syncQuickContact();
+    document.addEventListener('click', event => {
+        if (quickContact.open && (!quickContact.contains(event.target) || event.target.closest('a'))) {
+            quickContact.open = false;
+        }
+    });
+    document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && quickContact.open) {
+            quickContact.open = false;
+            quickContact.querySelector('summary').focus();
+        }
     });
 
     // 6. Modal Callbacks
@@ -447,6 +480,95 @@ document.addEventListener('DOMContentLoaded', () => {
             modalForm.reset();
         });
     }
+
+    const artwork = document.querySelector('.offer-art');
+    new IntersectionObserver(([entry]) => {
+        artwork.classList.toggle('in-view', entry.isIntersecting);
+    }).observe(artwork);
+
+    const quoteDialog = document.getElementById('quoteDialog');
+    const quoteForm = document.getElementById('quoteForm');
+    const quoteStatus = quoteDialog.querySelector('[role="status"]');
+    const sendQuote = quoteForm.querySelector('button');
+    const attachment = quoteForm.elements.quote;
+    const hostedQuote = !['localhost', '127.0.0.1'].includes(location.hostname) && location.protocol !== 'file:';
+    const quoteIntro = quoteDialog.querySelector('p');
+    function showQuoteChats(manual = true) {
+        if (manual) {
+            quoteForm.hidden = true;
+            quoteIntro.textContent = 'Откройте чат с TMK-WEB и прикрепите коммерческое предложение. Укажите номер телефона для обратной связи.';
+        }
+        const links = [...document.querySelectorAll('.quick-contact a[target="_blank"]')].map(source => {
+            const link = source.cloneNode(false);
+            link.className = 'btn btn-outline';
+            link.textContent = source.textContent.trim();
+            return link;
+        });
+        quoteStatus.replaceChildren(...links);
+    }
+    document.querySelector('.offer-action').addEventListener('click', () => {
+        if (!sendQuote.disabled) {
+            quoteStatus.textContent = '';
+            quoteForm.hidden = false;
+            if (hostedQuote) {
+                quoteIntro.textContent = 'Приложите КП и нажмите «Отправить файл». В меню выберите чат TMK-WEB в MAX или Telegram (@tmkvru). Или откройте чат ниже и прикрепите файл вручную.';
+                showQuoteChats(!navigator.canShare || !navigator.share);
+            }
+        }
+        quoteDialog.showModal();
+    });
+    quoteDialog.querySelector('.modal-close').onclick = () => quoteDialog.close();
+    quoteDialog.onclick = event => {
+        if (event.target === quoteDialog && !quoteDialog.matches(':hover')) quoteDialog.close();
+    };
+    attachment.onchange = () => {
+        const file = attachment.files[0];
+        attachment.setCustomValidity(!file || (file.size && file.size <= 10 * 1024 * 1024 &&
+            /\.(pdf|docx?|xlsx?|jpe?g|png)$/i.test(file.name)) ? '' :
+            'Выберите непустой файл указанного формата до 10 МБ.');
+        attachment.reportValidity();
+    };
+    quoteForm.onsubmit = async event => {
+        event.preventDefault();
+        if (sendQuote.disabled) return;
+        if (location.protocol === 'file:') {
+            const link = document.createElement('a');
+            link.href = 'http://localhost:3000/#offer-title';
+            link.textContent = 'Откройте локальный сайт для отправки файла';
+            quoteStatus.replaceChildren(link);
+            return;
+        }
+        if (hostedQuote) {
+            const data = {
+                files: [attachment.files[0]],
+                text: 'КП для расчёта скидки 25%. Мой телефон ' + quoteForm.elements.phone.value
+            };
+            if (!navigator.canShare(data)) return showQuoteChats();
+            try {
+                await navigator.share(data);
+                quoteForm.reset();
+                quoteDialog.close();
+            } catch (error) {
+                if (error.name !== 'AbortError') showQuoteChats();
+            }
+            return;
+        }
+        sendQuote.disabled = true;
+        quoteStatus.textContent = 'Отправляем файл…';
+        try {
+            const response = await fetch(quoteForm.action, {
+                method: 'POST', body: new FormData(quoteForm)
+            });
+            if (!response.ok || !(await response.json()).saved) throw new Error();
+            quoteForm.reset();
+            quoteForm.hidden = true;
+            quoteStatus.textContent = 'Файл получен. Спасибо!';
+        } catch {
+            quoteStatus.textContent = 'Не удалось отправить файл. Повторите попытку.';
+        } finally {
+            sendQuote.disabled = false;
+        }
+    };
 
     // Phone Auto Format
     const phoneInputs = document.querySelectorAll('input[type="tel"]');

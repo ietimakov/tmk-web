@@ -3312,11 +3312,25 @@ section[id],#calcForm {scroll-margin-top:94px}
 @media(max-width:720px){
  #hero {padding:0 0 48px;mask-image:linear-gradient(black calc(100% - 46px),transparent)}
  .portrait {width:100%;height:auto}
- #hero::after {display:none}
- .hero-grid {padding-top:44vw}
+ #hero::after {
+    height:45.5vw;
+    background:linear-gradient(90deg,#080d19c9,transparent 58%),
+               linear-gradient(0deg,#080d19 0%,#080d19aa 40%,transparent 60%);
+ }
+ .hero-grid {padding-top:5vw}
  .hero-text-content {max-width:none}
- .studio-line {font-size:12px;gap:7px;margin-bottom:12px}
- .studio-line:before {width:17px}
+ .studio-line {
+    width:52vw;
+    min-height:17vw;
+    align-items:flex-start;
+    font-size:clamp(12px,3.3vw,16px);
+    line-height:1.45;
+    gap:7px;
+    margin-bottom:0;
+    text-wrap:balance;
+    color:#e4edff;
+ }
+ .studio-line:before {width:17px;flex:none;margin-top:.65em}
  .hero-title {font-size:clamp(25px,7.1vw,38px);margin-bottom:12px}
  .hero-subtitle {font-size:.95rem;margin-bottom:14px}
  .hero-facts {font-size:clamp(11px,3.3vw,16px);gap:8px;margin-bottom:18px}

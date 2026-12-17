@@ -6,7 +6,7 @@
   "prices": {
     "base": {
       "landing": {
-        "price": 27000,
+        "price": 19000,
         "days": "3 – 5 дней",
         "name": "Лендинг"
       },
@@ -64,6 +64,10 @@
       "redesign": {
         "price": 10000,
         "name": "Редизайн сайта"
+      },
+      "privacy": {
+        "price": 15000,
+        "name": "Доработка сайта по 152-ФЗ"
       },
       "other": {
         "price": 0,

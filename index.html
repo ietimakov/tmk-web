@@ -15,14 +15,14 @@
     <meta property="og:url" content="https://tmk-web.ru/">
     <meta property="og:site_name" content="TMK-WEB">
     <meta property="og:locale" content="ru_RU">
-    <meta property="og:image" content="https://tmk-web.ru/assets/hero_tech.jpg">
-    <meta property="og:image:width" content="1376">
-    <meta property="og:image:height" content="768">
+    <meta property="og:image" content="https://tmk-web.ru/assets/hero-office.jpg">
+    <meta property="og:image:width" content="1860">
+    <meta property="og:image:height" content="846">
     <meta property="og:image:alt" content="TMK-WEB — разработка быстрых сайтов и интернет-маркетинг">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="TMK-WEB — Разработка сайтов и интернет-маркетинг">
     <meta name="twitter:description" content="Быстрые сайты, SEO и Яндекс.Директ для бизнеса по всей России.">
-    <meta name="twitter:image" content="https://tmk-web.ru/assets/hero_tech.jpg">
+    <meta name="twitter:image" content="https://tmk-web.ru/assets/hero-office.jpg">
 
     <script type="application/ld+json">
     {
@@ -78,14 +78,13 @@
     <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon.png">
 
     <link rel="preload" href="assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="assets/hero_tech-mobile.webp" as="image" media="(max-width: 600px)" fetchpriority="high">
-    <link rel="preload" href="assets/hero_tech.webp" as="image" media="(min-width: 601px)" fetchpriority="high">
-
-    <link rel="stylesheet" href="style.css?v=9df36caa7f">
+    <link rel="preload" href="assets/hero-office.jpg" as="image" fetchpriority="high">
+    <link rel="stylesheet" href="style.css?v=d6fa4c1bca">
 </head>
 <body>
     <!-- Yandex.Metrika counter -->
     <script type="text/javascript">
+        if (location.hostname === "tmk-web.ru" || location.hostname === "www.tmk-web.ru") {
         (function(m,e,t,r,i,k,a){
             m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
             m[i].l=1*new Date();
@@ -107,6 +106,7 @@
         })(window, document,'script','https://mc.yandex.ru/metrika/tag.js', 'ym');
 
         ym(94724643, 'init', {webvisor:true, clickmap:true, referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+        }
     </script>
     <noscript><div><img src="https://mc.yandex.ru/watch/94724643" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
     <!-- /Yandex.Metrika counter -->
@@ -122,7 +122,7 @@
             <div class="top-contacts">
                 <a href="https://max.ru/u/f9LHodD0cOJwpJ6r_Q7BhaTfJdhE2yAvu9MFI6rVFzwkVeKLxU55GmwC2JM" target="_blank" class="top-max">
                     <img src="assets/max_logo.svg" alt="" class="max-icon-sm">
-                    <span><span class="top-desktop">Написать в </span>MAX</span>
+                    <span>MAX</span>
                 </a>
                 <a href="https://t.me/tmkvru" target="_blank" class="top-tg">
                     <img src="assets/telegram.svg" alt="" class="max-icon-sm"> Telegram
@@ -147,12 +147,10 @@
             <nav class="main-nav" id="mainNav">
                 <ul>
                     <li><a href="#services" class="nav-link">Услуги</a></li>
-                    <li><a href="#calculator" class="nav-link">Калькулятор</a></li>
                     <li><a href="#portfolio" class="nav-link">Портфолио</a></li>
-                    <li><a href="#speed" class="nav-link">Скорость 90+</a></li>
+                    <li><a href="#calculator" class="nav-link">Калькулятор</a></li>
                     <li><a href="#advantages" class="nav-link">Преимущества</a></li>
                     <li><a href="#reviews" class="nav-link">Отзывы</a></li>
-                    <li><a href="#faq" class="nav-link">FAQ</a></li>
                     <li><a href="#contacts" class="nav-link">Контакты</a></li>
                 </ul>
             </nav>
@@ -255,22 +253,13 @@
 
     <!-- Hero Section -->
     <section class="hero-section" id="hero">
-        <div class="hero-bg-glow"></div>
+        <img class="portrait" src="assets/hero-office.jpg" alt="Представитель студии TMK-WEB за рабочим столом" width="1860" height="846" fetchpriority="high">
         <div class="container hero-grid">
             <div class="hero-text-content">
-                <div class="hero-badge">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap badge-icon"><path d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z"/></svg>
-                    <span>Более 10 лет создаем сайты и рекламу</span>
-                </div>
-
-                <h1 class="hero-title">
-                    Разработка сайтов и интернет-маркетинг<br><span class="gradient-text">«ПОД КЛЮЧ»</span>
-                </h1>
-
-                <p class="hero-subtitle">
-                    Создаем сайты с рекордной скоростью загрузки <strong>>90 баллов в Google PageSpeed</strong> и запускаем контекстную рекламу Яндекс.Директ с гарантией постоянных лидов и продаж.
-                </p>
-
+                <div class="studio-line">Веб-студия в Уфе · Работаем по России</div>
+                <h1 class="hero-title">Разработка сайтов<br>и интернет-маркетинг<br><span class="gradient-text">под ключ</span></h1>
+                <p class="hero-subtitle">Создаём сайты, которые приводят клиентов. Настраиваем рекламу и помогаем увеличивать продажи.</p>
+                <div class="hero-facts"><strong data-amount="landing">от 19 000 ₽</strong><span>от 3 дней</span><span>Гарантия 12 месяцев</span></div>
                 <div class="hero-cta-group">
                     <a href="#calculator" class="btn btn-primary btn-lg glow-button">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calculator"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg> Рассчитать стоимость за 1 мин
@@ -283,71 +272,7 @@
                     </a>
                 </div>
 
-                <!-- Live Metrics Pills -->
-                <div class="hero-metrics">
-                    <div class="metric-item">
-                        <div class="metric-val">10+</div>
-                        <div class="metric-lbl">Лет опыта в веб-разработке</div>
-                    </div>
-                    <div class="metric-divider"></div>
-                    <div class="metric-item">
-                        <div class="metric-val">150+</div>
-                        <div class="metric-lbl">Успешных проектов по РФ</div>
-                    </div>
-                    <div class="metric-divider"></div>
-                    <div class="metric-item">
-                        <div class="metric-val text-emerald">90+</div>
-                        <div class="metric-lbl">PageSpeed баллов Google</div>
-                    </div>
-                    <div class="metric-divider"></div>
-                    <div class="metric-item">
-                        <div class="metric-val text-amber">-20%</div>
-                        <div class="metric-lbl">Скидка на комплекс услуг</div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Hero Interactive Preview Showcase -->
-            <div class="hero-visual">
-                <div class="visual-card-wrapper glass-panel">
-                    <div class="window-bar">
-                        <div class="dots">
-                            <span class="dot dot-red"></span>
-                            <span class="dot dot-yellow"></span>
-                            <span class="dot dot-green"></span>
-                        </div>
-                        <div class="window-title">tmk-web.ru — High Performance Platform</div>
-                        <div class="speed-indicator">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gauge"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg> 99/100 PageSpeed
-                        </div>
-                    </div>
-                    
-                    <div class="visual-image-container">
-                        <picture>
-                            <source media="(max-width: 600px)" srcset="assets/hero_tech-mobile.webp" type="image/webp">
-                            <img src="assets/hero_tech.webp" alt="Интерфейс веб-разработки и маркетинга TMK-WEB" class="hero-image" width="1000" height="558" fetchpriority="high" decoding="async">
-                        </picture>
-                        <div class="floating-badge badge-top-right glass-card">
-                            <div class="icon-circle bg-emerald">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trending-up"><path d="M16 7h6v6"/><path d="m22 7-8.5 8.5-5-5L2 17"/></svg>
-                            </div>
-                            <div class="badge-content">
-                                <div class="badge-number">+340%</div>
-                                <div class="badge-text">Рост конверсии заявок</div>
-                            </div>
-                        </div>
-
-                        <div class="floating-badge badge-bottom-left glass-card">
-                            <div class="icon-circle bg-indigo">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
-                            </div>
-                            <div class="badge-content">
-                                <div class="badge-number">12 Месяцев</div>
-                                <div class="badge-text">Официальная гарантия</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+                <a class="review-link" href="#reviews"><span>★★★★★</span> 5 из 5 на Авито · Читать отзывы ↗</a>
             </div>
         </div>
     </section>
@@ -357,7 +282,7 @@
         <div class="container">
             <div class="section-header text-center">
                 <span class="section-tag">Наши направления</span>
-                <h2 class="section-title">Создаем решения, которые приносят прибыль</h2>
+                <h2 class="section-title">Услуги и цены</h2>
                 <p class="section-description">
                     От продающего лендинга до сложного интернет-магазина и системной настройки рекламы. Индивидуальный расчет под задачи вашего бизнеса.
                 </p>
@@ -389,13 +314,14 @@
                         <div class="feature-item"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg> Полная адаптация под мобильные</div>
                     </div>
 
+                    <strong class="service-price" data-amount="landing"></strong>
                     <div class="service-footer">
                         <div class="service-meta">
                             <span class="meta-label">Срок разработки</span>
                             <span class="meta-value">3 – 5 дней</span>
                         </div>
                         <button class="btn btn-outline btn-full open-modal-btn" data-service="Лендинг">
-                            Узнать стоимость <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                            Обсудить проект <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                         </button>
                     </div>
                 </div>
@@ -420,13 +346,14 @@
                         <div class="feature-item"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg> Простая CMS для самостоятельных правок</div>
                     </div>
 
+                    <strong class="service-price" data-amount="catalog"></strong>
                     <div class="service-footer">
                         <div class="service-meta">
                             <span class="meta-label">Срок разработки</span>
                             <span class="meta-value">7 – 10 дней</span>
                         </div>
                         <button class="btn btn-primary btn-full glow-button open-modal-btn" data-service="Многостраничный сайт">
-                            Узнать стоимость <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                            Обсудить проект <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                         </button>
                     </div>
                 </div>
@@ -450,19 +377,21 @@
                         <div class="feature-item"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg> Удобное управление остатками и ценами</div>
                     </div>
 
+                    <strong class="service-price" data-amount="shop"></strong>
                     <div class="service-footer">
                         <div class="service-meta">
                             <span class="meta-label">Срок разработки</span>
                             <span class="meta-value">от 14 дней</span>
                         </div>
                         <button class="btn btn-outline btn-full open-modal-btn" data-service="Интернет-магазин">
-                            Узнать стоимость <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                            Обсудить проект <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                         </button>
                     </div>
                 </div>
 
                 <!-- Card 4: Marketing & Promotion -->
                 <div data-summary="Продвижение и реклама" data-art="ads" data-caption="Приводим клиентов из Яндекса" class="service-card glass-card">
+                    <span class="popular-ribbon ads-bonus">До 80 000 ₽</span>
                     <div class="service-header">
                         <div class="service-icon bg-emerald-light">
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-line-chart"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></svg>
@@ -473,20 +402,21 @@
                     <p class="service-text">Привлечение потенциальных клиентов по всей России через Яндекс.Директ, SEO и социальные сети.</p>
                     
                     <div class="service-features">
-                        <div class="feature-item"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg> Настройка контекста в Яндекс (Поиск + РСЯ)</div>
+                        <div class="feature-item"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg><span>Реклама в Яндекс. <strong class="ads-bonus-text">Бонус до 80&nbsp;000&nbsp;₽ к рекламному бюджету</strong><small class="bonus-info">Уточним доступную сумму и условия акции для вашего бюджета до запуска.</small></span></div>
                         <div class="feature-item"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg> Поисковое продвижение (SEO Яндекс & Google)</div>
                         <div class="feature-item"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg> Рекламные кампании в VK и Telegram</div>
                         <div class="feature-item"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg> Лидогенерация (оплата за целевые заявки)</div>
                         <div class="feature-item"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg> Еженедельная аналитика и отчетность</div>
                     </div>
 
+                    <strong class="service-price" data-amount="ads"></strong>
                     <div class="service-footer">
                         <div class="service-meta">
                             <span class="meta-label">Запуск кампании</span>
                             <span class="meta-value">от 3 дней</span>
                         </div>
                         <button class="btn btn-outline btn-full open-modal-btn" data-service="Продвижение и реклама">
-                            Узнать стоимость <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                            Обсудить проект <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                         </button>
                     </div>
                 </div>
@@ -511,7 +441,7 @@
                     <div class="service-footer">
                         <div class="service-meta">
                             <span class="meta-label">Подключение</span>
-                            <span class="meta-value">от 18 000 ₽</span>
+                            <span class="meta-value" data-amount="ozon">от 18 000 ₽</span>
                         </div>
                         <button type="button" class="btn btn-outline btn-full open-modal-btn" data-service="Доставка OZON для бизнеса">
                             Обсудить подключение <span aria-hidden="true">→</span>
@@ -538,329 +468,37 @@
                     <div class="service-footer">
                         <div class="service-meta">
                             <span class="meta-label">Стоимость</span>
-                            <span class="meta-value">После оценки сайта</span>
+                            <span class="meta-value" data-amount="redesign">от 10 000 ₽</span>
                         </div>
                         <button type="button" class="btn btn-outline btn-full open-modal-btn" data-service="Редизайн вашего сайта">
                             Обсудить редизайн <span aria-hidden="true">→</span>
                         </button>
                     </div>
                 </article>
-            </div>
-        </div>
-    </section>
 
-    <!-- Interactive Cost Calculator -->
-    <section class="calculator-section section-padding" id="calculator">
-        <div class="container">
-            <div class="glass-panel calculator-card">
-                <div class="calc-header text-center">
-                    <span class="section-tag"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calculator"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg> Интерактивный калькулятор</span>
-                    <h2>Рассчитайте точную стоимость и сроки вашего проекта</h2>
-                    <p>Выберите параметры и получите индивидуальную скидку 20% на запуск под ключ</p>
-                </div>
-
-                <div class="calc-body-grid">
-                    <!-- Options Selector Controls -->
-                    <div class="calc-options">
-                        <!-- Step 1 -->
-                        <div class="calc-step">
-                            <label class="step-label">1. Тип веб-сайта:</label>
-                            <details class="mobile-site-type">
-                                <summary><span>Лендинг</span></summary>
-                                <div class="mobile-site-options" aria-label="Тип веб-сайта">
-                                    <button type="button" data-site-type="landing">Лендинг</button>
-                                    <button type="button" data-site-type="corporate">Многостраничный сайт</button>
-                                    <button type="button" data-site-type="shop">Интернет-магазин</button>
-                                    <button type="button" data-site-type="existing">У меня есть сайт</button>
-                                </div>
-                            </details>
-                            <div class="radio-buttons-grid">
-                                <label class="radio-card active">
-                                    <input type="radio" name="siteType" value="landing" checked>
-                                    <div class="radio-content">
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layout"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
-                                        <div class="radio-title">Лендинг</div>
-                                        <div class="radio-desc">Продающий 1-страничник</div>
-                                    </div>
-                                </label>
-                                <label class="radio-card">
-                                    <input type="radio" name="siteType" value="corporate">
-                                    <div class="radio-content">
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
-                                        <div class="radio-title">Многостраничный</div>
-                                        <div class="radio-desc">Каталог услуг или корпоративный</div>
-                                    </div>
-                                </label>
-                                <label class="radio-card">
-                                    <input type="radio" name="siteType" value="shop">
-                                    <div class="radio-content">
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag"><path d="M16 10a4 4 0 0 1-8 0"/><path d="M3.103 6.034h17.794"/><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"/></svg>
-                                        <div class="radio-title">Интернет-магазин</div>
-                                        <div class="radio-desc">Корзина, оплата и товары</div>
-                                    </div>
-                                </label>
-                                <label class="radio-card">
-                                    <input type="radio" name="siteType" value="existing">
-                                    <div class="radio-content">
-                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 22h8m-4-4v4"/></svg>
-                                        <div class="radio-title">У меня есть сайт</div>
-                                        <div class="radio-desc">Нужны доработки или продвижение</div>
-                                    </div>
-                                </label>
-                            </div>
-                        </div>
-
-                        <!-- Step 2 -->
-                        <div class="calc-step">
-                            <label class="step-label">2. Продвижение и Трафик:</label>
-                            <div class="checkbox-buttons-grid">
-                                <label class="checkbox-card active">
-                                    <input type="checkbox" name="marketing" value="yandex" checked>
-                                    <div class="checkbox-content">
-                                        <span class="chk-box"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg></span>
-                                        <div>
-                                            <div class="chk-title">Яндекс.Директ (Поиск + РСЯ)</div>
-                                            <div class="chk-desc">Запуск рекламы на нужный регион с первого дня</div>
-                                        </div>
-                                    </div>
-                                </label>
-                                <label class="checkbox-card">
-                                    <input type="checkbox" name="marketing" value="seo">
-                                    <div class="checkbox-content">
-                                        <span class="chk-box"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg></span>
-                                        <div>
-                                            <div class="chk-title">SEO продвижение</div>
-                                            <div class="chk-desc">Оптимизация для ТОП-10 Яндекс и Google</div>
-                                        </div>
-                                    </div>
-                                </label>
-                                <label class="checkbox-card">
-                                    <input type="checkbox" name="marketing" value="smm">
-                                    <div class="checkbox-content">
-                                        <span class="chk-box"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg></span>
-                                        <div>
-                                            <div class="chk-title">Трафик из VK / Telegram / MAX</div>
-                                            <div class="chk-desc">Таргетированная реклама и каналы</div>
-                                        </div>
-                                    </div>
-                                </label>
-                                <label class="checkbox-card">
-                                    <input type="checkbox" name="marketing" value="ai">
-                                    <div class="checkbox-content">
-                                        <span class="chk-box"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
-                                        <div>
-                                            <div class="chk-title">Продвижение в нейросетях AI</div>
-                                            <div class="chk-desc">Алиса / ChatGPT / Gemini</div>
-                                        </div>
-                                    </div>
-                                </label>
-                            </div>
-                        </div>
-
-                        <!-- Step 3 -->
-                        <div class="calc-step">
-                            <label class="step-label">3. Дополнительные опции:</label>
-                            <div class="options-checklist">
-                                <label class="custom-checkbox">
-                                    <input type="checkbox" name="extra" value="crm" checked>
-                                    <span class="checkmark"></span>
-                                    <span>Интеграция CRM (AmoCRM / Bitrix24 / Telegram бот)</span>
-                                </label>
-                                <label class="custom-checkbox">
-                                    <input type="checkbox" name="extra" value="pagespeed" checked>
-                                    <span class="checkmark"></span>
-                                    <span>Оптимизация скорости до 95+ PageSpeed</span>
-                                </label>
-                                <label class="custom-checkbox">
-                                    <input type="checkbox" name="extra" value="payment">
-                                    <span class="checkmark"></span>
-                                    <span>Подключение онлайн-эквайринга (ЮKassa/Тинькофф)</span>
-                                </label>
-                                <label class="custom-checkbox">
-                                    <input type="checkbox" name="extra" value="ozon">
-                                    <span class="checkmark"></span><span>Доставка OZON — 18 000 ₽</span>
-                                </label>
-                                <label class="custom-checkbox">
-                                    <input type="checkbox" name="extra" value="redesign">
-                                    <span class="checkmark"></span><span>Редизайн сайта — 10 000 ₽</span>
-                                </label>
-                                <label class="custom-checkbox">
-                                    <input type="checkbox" name="extra" value="other">
-                                    <span class="checkmark"></span><span>Другая</span>
-                                </label>
-                            </div>
-                            <input class="other-extra" type="text" maxlength="160" placeholder="Какая ещё услуга нужна?" hidden>
-                        </div>
+                <article data-summary="Доработка сайта по 152-ФЗ" data-art="privacy" data-caption="Документы, формы и уведомление РКН" class="service-card glass-card">
+                    <div class="service-header">
+                        <div class="service-icon" aria-hidden="true"></div>
+                        <span class="service-tag">152-ФЗ</span>
                     </div>
-
-                    <!-- Live Summary Panel -->
-                    <div class="calc-summary-panel glass-card">
-                        <div class="summary-header">
-                            <h3>Ваш индивидуальный проект</h3>
-                            <div class="promo-pill"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-percent"><line x1="19" x2="5" y1="5" y2="19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg> Скидка 20% активна</div>
-                        </div>
-
-                        <div class="summary-details">
-                            <div class="summary-row">
-                                <span>Тип проекта:</span>
-                                <strong id="summaryType">Лендинг</strong>
-                            </div>
-                            <div class="summary-row">
-                                <span>Маркетинговые каналы:</span>
-                                <strong id="summaryMarketing">Яндекс.Директ</strong>
-                            </div>
-                            <div class="summary-row">
-                                <span>Доп. сервисы:</span>
-                                <strong id="summaryExtras">CRM, PageSpeed 95+</strong>
-                            </div>
-                            <div class="summary-divider"></div>
-                            <div class="summary-row">
-                                <span>Ориентировочные сроки:</span>
-                                <strong id="summaryTime" class="text-cyan">3 – 5 рабочих дней</strong>
-                            </div>
-                            <div class="summary-row price-row">
-                                <span>Итоговый ориентир:</span>
-                                <div class="price-box">
-                                    <span class="old-price" id="summaryOldPrice">35 000 ₽</span>
-                                    <span class="current-price" id="summaryPrice">28 000 ₽</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <form id="calcForm" class="calc-form">
-                            <input type="hidden" name="calc_details" id="calcDetailsInput" value="">
-                            <div class="input-group">
-                                <input type="tel" id="calcPhone" required placeholder="+7 (___) ___-__-__">
-                            </div>
-                            <button type="submit" class="btn btn-primary btn-full glow-button">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lock"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Зафиксировать скидку 20%
-                            </button>
-                            <p class="form-disclaimer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg> Ваши данные защищены. Бесплатная консультация специалиста.</p>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="container" aria-labelledby="offer-title">
-        <div class="studio-offer">
-            <div class="offer-art" aria-hidden="true">
-                <svg viewBox="0 0 220 204" fill="none">
-                    <defs>
-                        <linearGradient id="offerChrome" x2=".32" y2="1">
-                            <stop stop-color="#fff"/><stop offset=".26" stop-color="#ffddd4"/>
-                            <stop offset=".42" stop-color="white"/><stop offset=".68" stop-color="#ff987e"/>
-                            <stop offset=".88" stop-color="#ffe4ce"/><stop offset="1" stop-color="#fff"/>
-                        </linearGradient>
-                        <linearGradient id="offerEdge">
-                            <stop stop-color="#720020"/><stop offset=".28" stop-color="#ff503c"/>
-                            <stop offset=".48" stop-color="#92001b"/><stop offset=".8" stop-color="#ff9173"/><stop offset="1" stop-color="#98001c"/>
-                        </linearGradient>
-                        <g id="offerMark" stroke-linecap="round" stroke-width="19">
-                            <circle cx="70" cy="57" r="23"/><circle cx="146" cy="137" r="23"/>
-                            <path d="M66 158 150 36"/>
-                        </g>
-                        <path id="offerSpark" d="M0-15Q1-1 12 0Q1 1 0 15Q-1 1-12 0Q-1-1 0-15" fill="white"/>
-                    </defs>
-                    <ellipse cx="110" cy="102" rx="111" ry="38" transform="rotate(-27 110 102)" stroke="#ffb799" opacity=".65"/>
-                    <g class="offer-glyph">
-                        <use href="#offerMark" x="7" y="12" stroke="#870019" stroke-opacity=".65"/>
-                        <use href="#offerMark" x="5" y="9" stroke="url(#offerEdge)"/>
-                        <use href="#offerMark" x="3" y="5" stroke="url(#offerEdge)"/>
-                        <use href="#offerMark" stroke="url(#offerChrome)"/>
-                        <use href="#offerSpark" x="57" y="36" class="offer-glint"/>
-                        <use href="#offerSpark" x="161" y="121" class="offer-glint"/>
-                    </g>
-                    <g transform="rotate(-27 110 102)">
-                        <path d="M-1 102a111 38 0 0 0 222 0" stroke="#ffdfc7" stroke-width="1.5"/>
-                        <circle class="offer-comet" cx="110" cy="102" r="4" fill="white"/>
-                    </g>
-                </svg>
-            </div>
-            <div class="offer-copy">
-                <h2 id="offer-title">Спецпредложение</h2>
-                <p>Пришлите коммерческое предложение от <strong><em>ЛЮБОЙ</em> российской веб-студии</strong>. Мы снизим цену на <b>25%</b> и сохраним объём, качество и сроки работ.</p>
-            </div>
-            <button type="button" class="btn offer-action" aria-haspopup="dialog" aria-controls="quoteDialog">
-                Отправить файл
-                <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V3m-5 5 5-5 5 5M3 15v5h18v-5"/></svg>
-            </button>
-        </div>
-    </section>
-
-    <dialog id="quoteDialog" aria-labelledby="quoteTitle">
-        <button type="button" class="modal-close" aria-label="Закрыть">&times;</button>
-        <h2 id="quoteTitle">Отправить файл</h2>
-        <p>Приложите коммерческое предложение. Мы свяжемся с вами для расчёта скидки 25%.</p>
-        <form id="quoteForm" method="post" enctype="multipart/form-data" action="/api/quotes">
-            <label>Имя
-                <input type="text" name="name" autocomplete="name" maxlength="80" placeholder="Как к вам обращаться">
-            </label>
-            <label>Ваш телефон
-                <input type="tel" name="phone" required autocomplete="tel" minlength="18" placeholder="+7 (___) ___-__-__">
-            </label>
-            <label>Комментарий
-                <input type="text" name="comment" maxlength="800" placeholder="Необязательно">
-            </label>
-            <label>Коммерческое предложение
-                <input type="file" name="quote" required accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png" aria-describedby="quoteHint">
-            </label>
-            <small id="quoteHint">PDF, Word, Excel, JPG или PNG до 10 МБ</small>
-            <button class="btn" type="submit">Отправить файл</button>
-        </form>
-        <p role="status"></p>
-    </dialog>
-
-    <!-- Speed Benchmark Section -->
-    <section class="speed-section section-padding" id="speed">
-        <div class="container">
-            <div class="section-header text-center">
-                <span class="section-tag"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gauge"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg> Гарантия скорости загрузки</span>
-                <h2 class="section-title">Скорость сайта ВСЕГДА выше 90 баллов в Google PageSpeed</h2>
-                <p class="section-description">
-                    Скорость — главный показатель успешного сайта. Быстрый сайт лучше ранжируется в Яндекс и Google, снижает стоимость клика в рекламе и превращает посетителей в покупателей.
-                </p>
-            </div>
-
-            <div class="speed-comparison-grid">
-                <!-- Slow Site -->
-                <div class="speed-card speed-bad glass-card">
-                    <div class="speed-card-header">
-                        <div class="score-circle score-red">
-                            <span>42</span>
-                        </div>
-                        <div>
-                            <h3>Обычный сайт конкурента</h3>
-                            <span class="status-badge bad">Медленная загрузка (~4.8 сек)</span>
-                        </div>
-                    </div>
-                    <ul class="speed-list">
-                        <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg> До 40% пользователей уходят не дождавшись загрузки</li>
-                        <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg> Завышенная стоимость клика в Яндекс.Директе</li>
-                        <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg> Плохое ранжирование в поисковых системах</li>
+                    <h3 class="service-title">Доработка сайта по 152-ФЗ</h3>
+                    <p class="service-text"><strong>Для 1 юрлица</strong> доработаем политику конфиденциальности, подготовим пользовательское соглашение, согласие на обработку ПДн и политику cookie.</p>
+                    <ul class="service-features">
+                        <li class="feature-item">4 страницы с абсолютными ссылками</li>
+                        <li class="feature-item">Окно о cookie и чекбоксы согласия во всех формах</li>
+                        <li class="feature-item">Подадим уведомление оператора ПДн в РКН онлайн</li>
+                        <li class="feature-item">Выдадим заполненный бланк, по запросу отправим почтой</li>
                     </ul>
-                </div>
-
-                <!-- TMK-WEB Site -->
-                <div class="speed-card speed-good glass-card">
-                    <div class="popular-ribbon">Наш стандарт</div>
-                    <div class="speed-card-header">
-                        <div class="score-circle score-green">
-                            <span>98</span>
+                    <div class="service-footer">
+                        <div class="service-meta">
+                            <span class="meta-label">Стоимость</span>
+                            <span class="meta-value" data-amount="privacy">15 000 ₽</span>
                         </div>
-                        <div>
-                            <h3>Сайт от TMK-WEB</h3>
-                            <span class="status-badge good">Молниеносно (~0.6 сек)</span>
-                        </div>
+                        <button type="button" class="btn btn-outline btn-full open-modal-btn" data-service="Доработка сайта по 152-ФЗ">
+                            Оставить заявку <span aria-hidden="true">→</span>
+                        </button>
                     </div>
-                    <ul class="speed-list">
-                        <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg> Мгновенная загрузка (TTFB < 0.2s)</li>
-                        <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg> Максимальная конверсия из клика в заявку</li>
-                        <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg> Минимальная цена за клик в Яндекс.Директ</li>
-                        <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg> Приоритет в поисковой выдаче Google и Яндекс</li>
-                    </ul>
-                </div>
+                </article>
             </div>
         </div>
     </section>
@@ -1157,60 +795,6 @@
         </div>
     </section>
 
-    <!-- Why Choose TMK-WEB (Advantages) -->
-    <section class="advantages-section section-padding" id="advantages">
-        <div class="container">
-            <div class="section-header text-center">
-                <span class="section-tag">Почему выбирают нас</span>
-                <h2 class="section-title">6 причин доверить разработку веб-студии TMK-WEB</h2>
-            </div>
-
-            <div class="advantages-grid">
-                <div class="adv-card glass-card">
-                    <div class="adv-number">01</div>
-                    <div class="adv-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div>
-                    <h3>Работаем по всей России</h3>
-                    <p>Обсуждаем задачи онлайн, согласовываем этапы и заключаем договор с клиентами из любого региона России.</p>
-                </div>
-
-                <div class="adv-card glass-card">
-                    <div class="adv-number">02</div>
-                    <div class="adv-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap"><path d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z"/></svg></div>
-                    <h3>Скорость > 90 PageSpeed</h3>
-                    <p>Оптимизируем код сайта до идеала. Ваш сайт загружается за доли секунды и получает высшие оценки от поисковиков.</p>
-                </div>
-
-                <div class="adv-card glass-card">
-                    <div class="adv-number">03</div>
-                    <div class="adv-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-target"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
-                    <h3>Комплекс "Сайт + Реклама"</h3>
-                    <p>Мы не просто рисуем макет, а сразу настраиваем Яндекс.Директ и SEO, чтобы ваш сайт приносил деньги с первых дней.</p>
-                </div>
-
-                <div class="adv-card glass-card">
-                    <div class="adv-number">04</div>
-                    <div class="adv-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg></div>
-                    <h3>Гарантия 12 месяцев</h3>
-                    <p>Сопровождаем ваш проект после запуска. Обучаем работе с CMS и оперативно помогаем по любым техническим вопросам.</p>
-                </div>
-
-                <div class="adv-card glass-card">
-                    <div class="adv-number">05</div>
-                    <div class="adv-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></div>
-                    <h3>Фиксированная смета</h3>
-                    <p>Цена и сроки прописываются в договоре. Никаких внезапных доплат в процессе работы.</p>
-                </div>
-
-                <div class="adv-card glass-card">
-                    <div class="adv-number">06</div>
-                    <div class="adv-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gift"><path d="M12 7v14"/><path d="M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"/><path d="M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5"/><rect x="3" y="7" width="18" height="4" rx="1"/></svg></div>
-                    <h3>Домен и хостинг в подарок</h3>
-                    <p>При заказе разработки сайта мы берем на себя регистрацию доменного имени и оплату хостинга.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- Customer Reviews -->
     <section class="reviews-section section-padding" id="reviews">
         <div class="container">
@@ -1306,6 +890,365 @@
         </div>
     </section>
 
+    <!-- Interactive Cost Calculator -->
+    <section class="calculator-section section-padding" id="calculator">
+        <div class="price-dock" hidden><strong></strong><a class="btn btn-primary" href="#calcForm">Получить смету ↓</a></div>
+        <div class="container">
+            <div class="glass-panel calculator-card">
+                <div class="calc-header text-center">
+                    <span class="section-tag"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calculator"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg> Интерактивный калькулятор</span>
+                    <h2>Рассчитайте стоимость проекта</h2>
+                    <p>Скидка 20% на весь заказ при разработке нового сайта с продвижением.</p>
+                </div>
+
+                <div class="calc-body-grid">
+                    <!-- Options Selector Controls -->
+                    <div class="calc-options">
+                        <!-- Step 1 -->
+                        <div class="calc-step">
+                            <label class="step-label">1. Тип веб-сайта:</label>
+                            <details class="mobile-site-type">
+                                <summary><span>Лендинг</span></summary>
+                                <div class="mobile-site-options" aria-label="Тип веб-сайта">
+                                    <button type="button" data-site-type="landing">Лендинг</button>
+                                    <button type="button" data-site-type="corporate">Многостраничный сайт</button>
+                                    <button type="button" data-site-type="shop">Интернет-магазин</button>
+                                    <button type="button" data-site-type="existing">У меня есть сайт</button>
+                                </div>
+                            </details>
+                            <div class="radio-buttons-grid">
+                                <label class="radio-card active">
+                                    <input type="radio" name="siteType" value="landing" checked>
+                                    <div class="radio-content">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layout"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+                                        <div class="radio-title">Лендинг</div>
+                                        <div class="radio-desc">Продающий 1-страничник</div>
+                                    </div>
+                                </label>
+                                <label class="radio-card">
+                                    <input type="radio" name="siteType" value="corporate">
+                                    <div class="radio-content">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+                                        <div class="radio-title">Многостраничный</div>
+                                        <div class="radio-desc">Каталог услуг или корпоративный</div>
+                                    </div>
+                                </label>
+                                <label class="radio-card">
+                                    <input type="radio" name="siteType" value="shop">
+                                    <div class="radio-content">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag"><path d="M16 10a4 4 0 0 1-8 0"/><path d="M3.103 6.034h17.794"/><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"/></svg>
+                                        <div class="radio-title">Интернет-магазин</div>
+                                        <div class="radio-desc">Корзина, оплата и товары</div>
+                                    </div>
+                                </label>
+                                <label class="radio-card">
+                                    <input type="radio" name="siteType" value="existing">
+                                    <div class="radio-content">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 22h8m-4-4v4"/></svg>
+                                        <div class="radio-title">У меня есть сайт</div>
+                                        <div class="radio-desc">Нужны доработки или продвижение</div>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Step 2 -->
+                        <div class="calc-step">
+                            <label class="step-label">2. Продвижение и Трафик:</label>
+                            <div class="checkbox-buttons-grid">
+                                <label class="checkbox-card">
+                                    <input type="checkbox" name="marketing" value="yandex">
+                                    <div class="checkbox-content">
+                                        <span class="chk-box"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg></span>
+                                        <div>
+                                            <div class="chk-title">Яндекс.Директ (Поиск + РСЯ)</div>
+                                            <div class="chk-desc">Запуск рекламы на нужный регион с первого дня</div>
+                                        </div>
+                                    </div>
+                                </label>
+                                <label class="checkbox-card">
+                                    <input type="checkbox" name="marketing" value="seo">
+                                    <div class="checkbox-content">
+                                        <span class="chk-box"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg></span>
+                                        <div>
+                                            <div class="chk-title">SEO продвижение</div>
+                                            <div class="chk-desc">Оптимизация для ТОП-10 Яндекс и Google</div>
+                                        </div>
+                                    </div>
+                                </label>
+                                <label class="checkbox-card">
+                                    <input type="checkbox" name="marketing" value="smm">
+                                    <div class="checkbox-content">
+                                        <span class="chk-box"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg></span>
+                                        <div>
+                                            <div class="chk-title">Трафик из VK / Telegram / MAX</div>
+                                            <div class="chk-desc">Таргетированная реклама и каналы</div>
+                                        </div>
+                                    </div>
+                                </label>
+                                <label class="checkbox-card">
+                                    <input type="checkbox" name="marketing" value="ai">
+                                    <div class="checkbox-content">
+                                        <span class="chk-box"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+                                        <div>
+                                            <div class="chk-title">Продвижение в нейросетях AI</div>
+                                            <div class="chk-desc">Алиса / ChatGPT / Gemini</div>
+                                        </div>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Step 3 -->
+                        <div class="calc-step">
+                            <label class="step-label">3. Дополнительные опции:</label>
+                            <div class="options-checklist">
+                                <label class="custom-checkbox">
+                                    <input type="checkbox" name="extra" value="crm">
+                                    <span class="checkmark"></span>
+                                    <span>Интеграция CRM (AmoCRM / Bitrix24 / Telegram бот)</span>
+                                </label>
+                                <label class="custom-checkbox">
+                                    <input type="checkbox" name="extra" value="pagespeed">
+                                    <span class="checkmark"></span>
+                                    <span>Оптимизация скорости до 95+ PageSpeed</span>
+                                </label>
+                                <label class="custom-checkbox">
+                                    <input type="checkbox" name="extra" value="payment">
+                                    <span class="checkmark"></span>
+                                    <span>Подключение онлайн-эквайринга (ЮKassa/Тинькофф)</span>
+                                </label>
+                                <label class="custom-checkbox">
+                                    <input type="checkbox" name="extra" value="ozon">
+                                    <span class="checkmark"></span><span>Доставка OZON</span>
+                                </label>
+                                <label class="custom-checkbox">
+                                    <input type="checkbox" name="extra" value="redesign">
+                                    <span class="checkmark"></span><span>Редизайн сайта</span>
+                                </label>
+                                <label class="custom-checkbox">
+                                    <input type="checkbox" name="extra" value="privacy">
+                                    <span class="checkmark"></span><span>Доработка по 152-ФЗ</span>
+                                </label>
+                                <label class="custom-checkbox">
+                                    <input type="checkbox" name="extra" value="other">
+                                    <span class="checkmark"></span><span>Другая</span>
+                                </label>
+                            </div>
+                            <input class="other-extra" type="text" maxlength="160" placeholder="Какая ещё услуга нужна?" hidden>
+                        </div>
+                    </div>
+
+                    <!-- Live Summary Panel -->
+                    <div class="calc-summary-panel glass-card">
+                        <div class="summary-header">
+                            <h3>Ваш индивидуальный проект</h3>
+                            <div class="promo-pill" hidden><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-percent"><line x1="19" x2="5" y1="5" y2="19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg> Скидка 20% активна</div>
+                        </div>
+
+                        <div class="summary-details">
+                            <div class="summary-row">
+                                <span>Тип проекта:</span>
+                                <strong id="summaryType">Лендинг</strong>
+                            </div>
+                            <div class="summary-row">
+                                <span>Маркетинговые каналы:</span>
+                                <strong id="summaryMarketing">Без рекламы</strong>
+                            </div>
+                            <div class="summary-row">
+                                <span>Доп. сервисы:</span>
+                                <strong id="summaryExtras">Без опций</strong>
+                            </div>
+                            <div class="summary-divider"></div>
+                            <div class="summary-row">
+                                <span>Ориентировочные сроки:</span>
+                                <strong id="summaryTime" class="text-cyan">3 – 5 рабочих дней</strong>
+                            </div>
+                            <div class="summary-row price-row">
+                                <span>Итого:</span>
+                                <div class="price-box">
+                                    <span class="old-price" id="summaryOldPrice" hidden>35 000 ₽</span>
+                                    <span class="current-price" id="summaryPrice">19 000 ₽</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <form id="calcForm" class="calc-form">
+                            <input type="hidden" name="calc_details" id="calcDetailsInput" value="">
+                            <div class="input-group">
+                                <input type="tel" aria-label="Телефон для сметы" id="calcPhone" placeholder="Телефон (необязательно)">
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full glow-button">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lock"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Получить смету
+                            </button>
+                            <p class="form-disclaimer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg> Отправьте расчёт в MAX или Telegram для бесплатной консультации.</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container" aria-labelledby="offer-title">
+        <div class="studio-offer">
+            <div class="offer-art" aria-hidden="true">
+                <svg viewBox="0 0 220 204" fill="none">
+                    <defs>
+                        <linearGradient id="offerChrome" x2=".32" y2="1">
+                            <stop stop-color="#fff"/><stop offset=".26" stop-color="#ffddd4"/>
+                            <stop offset=".42" stop-color="white"/><stop offset=".68" stop-color="#ff987e"/>
+                            <stop offset=".88" stop-color="#ffe4ce"/><stop offset="1" stop-color="#fff"/>
+                        </linearGradient>
+                        <linearGradient id="offerEdge">
+                            <stop stop-color="#720020"/><stop offset=".28" stop-color="#ff503c"/>
+                            <stop offset=".48" stop-color="#92001b"/><stop offset=".8" stop-color="#ff9173"/><stop offset="1" stop-color="#98001c"/>
+                        </linearGradient>
+                        <g id="offerMark" stroke-linecap="round" stroke-width="19">
+                            <circle cx="70" cy="57" r="23"/><circle cx="146" cy="137" r="23"/>
+                            <path d="M66 158 150 36"/>
+                        </g>
+                        <path id="offerSpark" d="M0-15Q1-1 12 0Q1 1 0 15Q-1 1-12 0Q-1-1 0-15" fill="white"/>
+                    </defs>
+                    <ellipse cx="110" cy="102" rx="111" ry="38" transform="rotate(-27 110 102)" stroke="#ffb799" opacity=".65"/>
+                    <g class="offer-glyph">
+                        <use href="#offerMark" x="7" y="12" stroke="#870019" stroke-opacity=".65"/>
+                        <use href="#offerMark" x="5" y="9" stroke="url(#offerEdge)"/>
+                        <use href="#offerMark" x="3" y="5" stroke="url(#offerEdge)"/>
+                        <use href="#offerMark" stroke="url(#offerChrome)"/>
+                        <use href="#offerSpark" x="57" y="36" class="offer-glint"/>
+                        <use href="#offerSpark" x="161" y="121" class="offer-glint"/>
+                    </g>
+                    <g transform="rotate(-27 110 102)">
+                        <path d="M-1 102a111 38 0 0 0 222 0" stroke="#ffdfc7" stroke-width="1.5"/>
+                        <circle class="offer-comet" cx="110" cy="102" r="4" fill="white"/>
+                    </g>
+                </svg>
+            </div>
+            <div class="offer-copy">
+                <h2 id="offer-title">Спецпредложение</h2>
+                <p>Пришлите коммерческое предложение от <strong><em>ЛЮБОЙ</em> российской веб-студии</strong>. Сравним сметы и снизим цену предложения на <b>25%</b> и сохраним объём, качество и сроки работ.</p>
+            </div>
+            <button type="button" class="btn offer-action" aria-haspopup="dialog" aria-controls="quoteDialog">
+                Отправить КП
+                <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V3m-5 5 5-5 5 5M3 15v5h18v-5"/></svg>
+            </button>
+        </div>
+    </section>
+
+    <dialog id="quoteDialog" aria-labelledby="quoteTitle">
+        <button type="button" class="modal-close" aria-label="Закрыть">&times;</button>
+        <h2 id="quoteTitle">Отправить КП</h2>
+        <p>Выберите мессенджер и приложите предложение российской веб-студии. Сравним объём и сроки работ и подготовим смету со скидкой 25%.</p>
+        <p role="status"></p>
+    </dialog>
+
+    <!-- Why Choose TMK-WEB (Advantages) -->
+    <section class="advantages-section section-padding" id="advantages">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Почему выбирают нас</span>
+                <h2 class="section-title">6 причин доверить разработку веб-студии TMK-WEB</h2>
+            </div>
+
+            <div class="advantages-grid">
+                <div class="adv-card glass-card">
+                    <div class="adv-number">01</div>
+                    <div class="adv-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div>
+                    <h3>Работаем по всей России</h3>
+                    <p>Обсуждаем задачи онлайн, согласовываем этапы и заключаем договор с клиентами из любого региона России.</p>
+                </div>
+
+                <div class="adv-card glass-card">
+                    <div class="adv-number">02</div>
+                    <div class="adv-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap"><path d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z"/></svg></div>
+                    <h3>Скорость > 90 PageSpeed</h3>
+                    <p>Оптимизируем код сайта до идеала. Ваш сайт загружается за доли секунды и получает высшие оценки от поисковиков.</p>
+                </div>
+
+                <div class="adv-card glass-card">
+                    <div class="adv-number">03</div>
+                    <div class="adv-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-target"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+                    <h3>Комплекс "Сайт + Реклама"</h3>
+                    <p>Мы не просто рисуем макет, а сразу настраиваем Яндекс.Директ и SEO, чтобы ваш сайт приносил деньги с первых дней.</p>
+                </div>
+
+                <div class="adv-card glass-card">
+                    <div class="adv-number">04</div>
+                    <div class="adv-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg></div>
+                    <h3>Гарантия 12 месяцев</h3>
+                    <p>Сопровождаем ваш проект после запуска. Обучаем работе с CMS и оперативно помогаем по любым техническим вопросам.</p>
+                </div>
+
+                <div class="adv-card glass-card">
+                    <div class="adv-number">05</div>
+                    <div class="adv-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></div>
+                    <h3>Фиксированная смета</h3>
+                    <p>Цена и сроки прописываются в договоре. Никаких внезапных доплат в процессе работы.</p>
+                </div>
+
+                <div class="adv-card glass-card">
+                    <div class="adv-number">06</div>
+                    <div class="adv-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gift"><path d="M12 7v14"/><path d="M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"/><path d="M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5"/><rect x="3" y="7" width="18" height="4" rx="1"/></svg></div>
+                    <h3>Домен и хостинг в подарок</h3>
+                    <p>При заказе разработки сайта мы берем на себя регистрацию доменного имени и оплату хостинга.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Speed Benchmark Section -->
+    <section class="speed-section section-padding" id="speed">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gauge"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg> Гарантия скорости загрузки</span>
+                <h2 class="section-title">Скорость сайта ВСЕГДА выше 90 баллов в Google PageSpeed</h2>
+                <p class="section-description">
+                    Скорость — главный показатель успешного сайта. Быстрый сайт лучше ранжируется в Яндекс и Google, снижает стоимость клика в рекламе и превращает посетителей в покупателей.
+                </p>
+            </div>
+
+            <div class="speed-comparison-grid">
+                <!-- Slow Site -->
+                <div class="speed-card speed-bad glass-card">
+                    <div class="speed-card-header">
+                        <div class="score-circle score-red">
+                            <span>42</span>
+                        </div>
+                        <div>
+                            <h3>Обычный сайт конкурента</h3>
+                            <span class="status-badge bad">Медленная загрузка (~4.8 сек)</span>
+                        </div>
+                    </div>
+                    <ul class="speed-list">
+                        <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg> До 40% пользователей уходят не дождавшись загрузки</li>
+                        <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg> Завышенная стоимость клика в Яндекс.Директе</li>
+                        <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg> Плохое ранжирование в поисковых системах</li>
+                    </ul>
+                </div>
+
+                <!-- TMK-WEB Site -->
+                <div class="speed-card speed-good glass-card">
+                    <div class="popular-ribbon">Наш стандарт</div>
+                    <div class="speed-card-header">
+                        <div class="score-circle score-green">
+                            <span>98</span>
+                        </div>
+                        <div>
+                            <h3>Сайт от TMK-WEB</h3>
+                            <span class="status-badge good">Молниеносно (~0.6 сек)</span>
+                        </div>
+                    </div>
+                    <ul class="speed-list">
+                        <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg> Мгновенная загрузка (TTFB < 0.2s)</li>
+                        <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg> Максимальная конверсия из клика в заявку</li>
+                        <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg> Минимальная цена за клик в Яндекс.Директ</li>
+                        <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><path d="M20 6 9 17l-5-5"/></svg> Приоритет в поисковой выдаче Google и Яндекс</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Special Offer Banner -->
     <section class="promo-banner-section">
         <div class="container">
@@ -1396,8 +1339,8 @@
                 <!-- Info Column -->
                 <div class="contacts-info glass-card">
                     <span class="section-tag">Связаться с нами</span>
-                    <h2>Готовы обсудить ваш проект?</h2>
-                    <p>Свяжитесь с нами любым удобным способом или приходите в наш офис в Уфе!</p>
+                    <h2>Давайте обсудим ваш проект</h2>
+                    <p>Лично обсудим вашу задачу, подберём подходящее решение и подготовим смету бесплатно.</p>
 
                     <div class="contact-details-list">
                         <div class="contact-detail-item">
@@ -1436,20 +1379,20 @@
                 <!-- Form Column -->
                 <div class="contacts-form-wrapper glass-panel">
                     <h3>Оставьте заявку на бесплатный расчет</h3>
-                    <p>Перезвоним в течение 15 минут, ответим на вопросы и составим смету проекта.</p>
+                    <p>Подготовьте сообщение и отправьте его в MAX или Telegram.</p>
 
                     <form id="contactForm" class="main-contact-form">
                         <div class="form-group">
-                            <label for="userName"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Ваше имя</label>
+                            <label for="userName"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Ваше имя (необязательно)</label>
                             <div class="input-with-icon">
-                                <input type="text" id="userName" required placeholder="Алексей">
+                                <input type="text" id="userName" placeholder="Алексей">
                             </div>
                         </div>
 
                         <div class="form-group">
                             <label for="userPhone"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Номер телефона</label>
                             <div class="input-with-icon">
-                                <input type="tel" id="userPhone" required placeholder="+7 (___) ___-__-__">
+                                <input type="tel" id="userPhone" placeholder="Телефон (необязательно)">
                             </div>
                         </div>
 
@@ -1460,6 +1403,7 @@
                                 <option value="Многостраничный сайт">Многостраничный сайт / Каталог</option>
                                 <option value="Интернет-магазин">Интернет-магазин</option>
                                 <option value="Продвижение">Продвижение и реклама (Яндекс.Директ / SEO)</option>
+                                <option value="Доработка сайта по 152-ФЗ">Доработка сайта по 152-ФЗ</option>
                                 <option value="Консультация">Консультация и бесплатный аудит</option>
                             </select>
                             <details class="task-picker">
@@ -1474,9 +1418,9 @@
                         </div>
 
                         <button type="submit" class="btn btn-primary btn-full glow-button btn-lg">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg> Отправить заявку
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg> Подготовить заявку
                         </button>
-                        <p class="privacy-note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+                        <p class="privacy-note">Перед отправкой вы сможете проверить текст в чате.</p>
                     </form>
                 </div>
             </div>
@@ -1509,23 +1453,6 @@
         </div>
     </footer>
 
-    <!-- Floating Sticky Action Bar (Mobile & Desktop Quick Access) -->
-    <div class="floating-cta-bar">
-        <p class="floating-cta-heading">Консультация и смета бесплатно</p>
-        <a href="https://max.ru/u/f9LHodD0cOJwpJ6r_Q7BhaTfJdhE2yAvu9MFI6rVFzwkVeKLxU55GmwC2JM" target="_blank" class="floating-btn max-float" title="MAX">
-            <img src="assets/max_logo.svg" alt="MAX" class="max-icon-btn">
-            <span class="btn-text">MAX</span>
-        </a>
-        <a href="https://t.me/tmkvru" target="_blank" class="floating-btn tg-float" title="Написать в Telegram">
-            <img src="assets/telegram.svg" alt="" class="max-icon-btn">
-            <span class="btn-text">Telegram</span>
-        </a>
-        <a href="tel:+79659484195" class="floating-btn phone-float" title="Позвонить">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>
-            <span class="btn-text">+7 (965) 948-4195</span>
-        </a>
-    </div>
-
     <details class="quick-contact" hidden>
         <summary aria-label="Связаться с нами">
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -1554,9 +1481,9 @@
         <div class="modal-window glass-panel">
             <button class="modal-close" id="modalClose">&times;</button>
             <div class="modal-header text-center">
-                <span class="section-tag" id="modalTag">Заявка на расчет</span>
-                <h3 id="modalTitle">Узнать стоимость проекта</h3>
-                <p id="modalSubtitle">Оставьте ваш номер, мы перезвоним в течение 15 минут</p>
+                <span class="section-tag" id="modalTag">Бесплатная консультация</span>
+                <h3 id="modalTitle">Обсудить проект</h3>
+                <p id="modalSubtitle">Подготовьте запрос для MAX или Telegram.</p>
             </div>
             <form id="modalForm" class="modal-form">
                 <input type="hidden" id="modalServiceInput" value="">
@@ -1564,16 +1491,25 @@
                     <label>Ваш телефон</label>
                     <div class="input-with-icon">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>
-                        <input type="tel" id="modalPhone" required placeholder="+7 (___) ___-__-__">
+                        <input type="tel" id="modalPhone" placeholder="Телефон (необязательно)">
                     </div>
                 </div>
                 <button type="submit" class="btn btn-primary btn-full glow-button">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle"><path d="M21.801 10A10 10 0 1 1 17 3.335"/><path d="m9 11 3 3L22 4"/></svg> Запросить расчет
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle"><path d="M21.801 10A10 10 0 1 1 17 3.335"/><path d="m9 11 3 3L22 4"/></svg> Подготовить запрос
                 </button>
             </form>
         </div>
     </div>
 
+    <dialog id="draft" aria-labelledby="draftTitle">
+        <button type="button" class="modal-close" aria-label="Закрыть" onclick="this.closest('dialog').close()">×</button>
+        <h2 id="draftTitle">Заявка готова</h2>
+        <p>Скопируйте текст, выберите чат и отправьте сообщение.</p>
+        <textarea readonly class="ym-disable-keys" aria-label="Текст заявки" rows="6"></textarea>
+        <button type="button" class="btn btn-primary btn-full" id="copyDraft">Скопировать текст</button>
+        <div class="messenger-actions social-links-row"></div>
+        <a href="tel:+79659484195">Позвонить +7 (965) 948-4195</a>
+    </dialog>
     <!-- Toast Notification -->
     <div class="toast-notification" id="toast">
         <div class="toast-icon bg-emerald">
@@ -1585,9 +1521,9 @@
         </div>
     </div>
 
-    <script src="script.js?v=13d14dc6bc"></script>
+    <script src="script.js?v=eab03031b8"></script>
     <script src="reviews.js?v=cfe12d6ae5"></script>
-    <script src="rocket.js?v=a2152c7265"></script>
+
 
 
 </body>

@@ -2457,6 +2457,10 @@ img {
 .footer-sections strong { color: #fff; }
 .footer-sections a:hover strong { color: var(--cyan); }
 .footer-sections span { font-size: .8rem; }
+@media (max-width: 600px) {
+    .footer-sections { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .footer-sections a[href="#contacts"] { display: none; }
+}
 
 .address-sub {
     font-size: 0.8rem;
@@ -3234,6 +3238,10 @@ img {
     padding: 3px 9px;
     margin-bottom: 5px;
     font-size: .75rem;
+}
+
+@media (max-width: 365px) {
+    .service-list .ads-bonus { padding-inline: 6px; font-size: 11px; }
 }
 
 /* Personal consultation */

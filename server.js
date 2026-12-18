@@ -42,6 +42,7 @@ const MIME_TYPES = {
     '.jpeg': 'image/jpeg',
     '.png': 'image/png',
     '.webp': 'image/webp',
+    '.mp4': 'video/mp4',
     '.woff2': 'font/woff2',
     '.svg': 'image/svg+xml',
     '.ico': 'image/x-icon'

@@ -1497,6 +1497,20 @@ img {
 }
 
 /* Speed Benchmark Section */
+.speed-check { margin: 24px 0 36px; }
+.speed-check-title { color: #fff; font-weight: 600; margin-bottom: 12px; }
+.speed-check-button { padding: 11px 20px; font-size: .9rem; }
+.speed-check-button span { font-size: 1.1em; }
+#speedReport { position: fixed; margin: auto; width: min(700px, 94vw); max-height: 90dvh; padding: 26px; border: 1px solid #394268; border-radius: 20px; background: #101523; color: #fff; text-align: center; overflow-y: auto; }
+#speedReport::backdrop { background: #030510db; }
+#speedReport h3 { padding: 0 30px; font-size: 1.2rem; }
+#speedReport p { margin: 8px 0 16px; color: #aab4ca; font-size: .85rem; }
+#speedReport img { display: block; width: 100%; height: auto; border-radius: 10px; }
+#speedReport .speed-report-close { position: absolute; top: 10px; right: 15px; border: 0; background: transparent; color: #fff; font-size: 30px; cursor: pointer; }
+.speed-report-link { display: inline-block; margin-top: 16px; color: #8bcfff; }
+@media (max-width: 600px) { #speedReport { padding: 20px 12px; } }
+
+
 .speed-comparison-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;

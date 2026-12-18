@@ -79,7 +79,7 @@
 
     <link rel="preload" href="assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/hero-start.webp" as="image" media="(prefers-reduced-motion: no-preference)" fetchpriority="high">
-    <link rel="stylesheet" href="style.css?v=77e3bfacf2">
+    <link rel="stylesheet" href="style.css?v=8bf62424d8">
 </head>
 <body>
     <!-- Yandex.Metrika counter -->
@@ -1223,6 +1223,17 @@
                 <p class="section-description">
                     Скорость — главный показатель успешного сайта. Быстрый сайт лучше ранжируется в Яндекс и Google, снижает стоимость клика в рекламе и превращает посетителей в покупателей.
                 </p>
+                <div class="speed-check">
+                    <p class="speed-check-title">Убедитесь сами — проверьте этот сайт</p>
+                    <button type="button" class="btn btn-outline speed-check-button" aria-haspopup="dialog" aria-controls="speedReport" onclick="document.getElementById('speedReport').showModal()">Открыть отчёт PageSpeed <span aria-hidden="true">↗</span></button>
+                    <dialog id="speedReport" aria-labelledby="speedReportTitle">
+                        <form method="dialog"><button class="speed-report-close" aria-label="Закрыть">×</button></form>
+                        <h3 id="speedReportTitle">Результат Google PageSpeed</h3>
+                        <p>Снимок отчёта от 18 декабря 2026 года</p>
+                        <img src="assets/pagespeed-report.webp" width="642" height="743" alt="Отчёт PageSpeed для tmk-web.ru, производительность на мобильных устройствах — 100 баллов" loading="lazy" decoding="async">
+                        <a class="speed-report-link" href="https://pagespeed.web.dev/analysis/https-tmk-web-ru/iwxbfz2bhfmtnt0dd3dcd1?form_factor=mobile" target="_blank" rel="noopener noreferrer">Открыть оригинал отчёта в Google ↗</a>
+                    </dialog>
+                </div>
             </div>
 
             <div class="speed-comparison-grid">
